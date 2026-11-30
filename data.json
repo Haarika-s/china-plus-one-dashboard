@@ -1,0 +1,4704 @@
+{
+  "countries": [
+    {
+      "iso": "POL",
+      "name": "Poland",
+      "group": "Diversification destination",
+      "group_full": "Potential Diversification Beneficiary",
+      "lonlat": [
+        19.1,
+        51.9
+      ],
+      "numeric_id": "616",
+      "risk_2023": 32.03717580042054,
+      "risk_avg_0_100": 29.7789675627919,
+      "risk": 3.680107080651271,
+      "risk_rank": 4,
+      "cluster": 1,
+      "cluster_profile": "Lower Average Risk",
+      "risk_category": "Lower Risk",
+      "opp_category": "Higher Opportunity",
+      "quadrant": "Priority Investment",
+      "opp": 8.14728690995566,
+      "opp_rank": 1,
+      "fdi_21_23": 5.27950502577517,
+      "fdi_23_25": 2.885548729521203,
+      "mfg_exports": 78.53165175680603,
+      "lpi": 3.6,
+      "fdi_norm": 1.0,
+      "mfg_norm": 0.7094561618906855,
+      "lpi_norm": 0.5833333333333336,
+      "fdi_contrib": 0.4,
+      "mfg_contrib": 0.2483096566617399,
+      "lpi_contrib": 0.1458333333333334,
+      "recent_fdi_score": 6.897478836819106,
+      "recent_fdi_rank": 4,
+      "opp_best_rank": 1,
+      "opp_worst_rank": 4,
+      "top5_consistency": 100.0,
+      "safety": 7.319892919348729,
+      "attractiveness": 7.650850515591502,
+      "cluster_adj": 1.0,
+      "adj_attractiveness": 7.650850515591502,
+      "prelim_weight": 10.36824257800972,
+      "prelim_alloc": 31.10472773402916,
+      "min_weight": 0,
+      "max_weight": 0.15,
+      "final_weight": 11.73133432241295,
+      "final_alloc": 35.19400296723885,
+      "weight_change_pp": 1.36309174440323,
+      "alloc_change_vs_prelim": 4.08927523320969,
+      "final_rank": 1,
+      "alloc_rounded": 35.194,
+      "scen_min": 33.8008,
+      "scen_max": 36.701,
+      "stability": "Highly Stable",
+      "target_industries": "Automotive components; Industrial machinery",
+      "rationale": "European manufacturing diversification",
+      "approach": "Core strategic investment",
+      "mitigation": "Diversify customers and monitor energy costs",
+      "monitoring_indicators": "EU industrial demand; Energy prices",
+      "research_status": "Supporting evidence added - sector diligence pending",
+      "research": {
+        "finding": "Participation in European automotive component supply chains.",
+        "implication": "Supports European manufacturing diversification.",
+        "org": "UNIDO",
+        "year": 2026,
+        "title": "Building Sustainable Supply Chains for Developing Economies: Pathways to 2050",
+        "urls": [
+          "https://www.unido.org/sites/default/files/unido-publications/2026-02/Building%20Sustainable%20Supply%20Chains%20for%20Developing%20Economies%20-%20Pathways%20to%202050.pdf"
+        ],
+        "review_date": "2026-11-29",
+        "evidence_type": "Qualitative sector and supply-chain evidence"
+      },
+      "phases": [
+        21.1164,
+        8.7985,
+        5.279100000000001
+      ],
+      "phase_weights": [
+        0.6,
+        0.25,
+        0.15
+      ],
+      "phase_conditions": [
+        "Complete sector, legal, financial and operational due diligence",
+        "Review updated risk indicators, investment milestones and portfolio constraints before additional deployment",
+        "Confirm investment performance, updated opportunity assessment and continued strategic alignment"
+      ],
+      "deployment_status": "Proposed conditional capital deployment"
+    },
+    {
+      "iso": "DEU",
+      "name": "Germany",
+      "group": "Established hub",
+      "group_full": "Established Manufacturing Hub",
+      "lonlat": [
+        10.4,
+        51.2
+      ],
+      "numeric_id": "276",
+      "risk_2023": 22.50743596660135,
+      "risk_avg_0_100": 23.58212230848071,
+      "risk": 3.122391007763264,
+      "risk_rank": 2,
+      "cluster": 1,
+      "cluster_profile": "Lower Average Risk",
+      "risk_category": "Lower Risk",
+      "opp_category": "Higher Opportunity",
+      "quadrant": "Priority Investment",
+      "opp": 7.035330612334275,
+      "opp_rank": 3,
+      "fdi_21_23": 2.24827460214003,
+      "fdi_23_25": 1.737845413328997,
+      "mfg_exports": 83.97273866126353,
+      "lpi": 4.1,
+      "fdi_norm": 0.3327866179794475,
+      "mfg_norm": 0.821364694478814,
+      "lpi_norm": 1.0,
+      "fdi_contrib": 0.133114647191779,
+      "mfg_contrib": 0.2874776430675849,
+      "lpi_contrib": 0.25,
+      "recent_fdi_score": 7.141714754740379,
+      "recent_fdi_rank": 2,
+      "opp_best_rank": 1,
+      "opp_worst_rank": 3,
+      "top5_consistency": 100.0,
+      "safety": 7.877608992236736,
+      "attractiveness": 7.540697640275752,
+      "cluster_adj": 1.0,
+      "adj_attractiveness": 7.540697640275752,
+      "prelim_weight": 10.218966137487,
+      "prelim_alloc": 30.65689841246099,
+      "min_weight": 0,
+      "max_weight": 0.15,
+      "final_weight": 11.58205788189022,
+      "final_alloc": 34.74617364567067,
+      "weight_change_pp": 1.363091744403228,
+      "alloc_change_vs_prelim": 4.08927523320968,
+      "final_rank": 2,
+      "alloc_rounded": 34.7462,
+      "scen_min": 33.9003,
+      "scen_max": 35.7346,
+      "stability": "Highly Stable",
+      "target_industries": "Industrial automation; Advanced manufacturing",
+      "rationale": "Established industrial capabilities and relatively low model risk",
+      "approach": "Core strategic investment",
+      "mitigation": "Prioritize efficient and technology-intensive manufacturers",
+      "monitoring_indicators": "Industrial production; Energy costs",
+      "research_status": "Supporting evidence added - sector diligence pending",
+      "research": {
+        "finding": "Established manufacturing ecosystem with automotive and machinery capabilities.",
+        "implication": "Supports investment in advanced industrial businesses.",
+        "org": "OECD",
+        "year": 2026,
+        "title": "Fit-for-Future Manufacturing SMEs: Country Profiles",
+        "urls": [
+          "https://www.oecd.org/en/publications/fit-for-future-manufacturing-smes_19e33bb9-en/full-report/country-profiles_59454c52.html"
+        ],
+        "review_date": "2026-11-29",
+        "evidence_type": "Qualitative sector and supply-chain evidence"
+      },
+      "phases": [
+        20.84772,
+        8.68655,
+        5.21193
+      ],
+      "phase_weights": [
+        0.6,
+        0.25,
+        0.15
+      ],
+      "phase_conditions": [
+        "Complete sector, legal, financial and operational due diligence",
+        "Review updated risk indicators, investment milestones and portfolio constraints before additional deployment",
+        "Confirm investment performance, updated opportunity assessment and continued strategic alignment"
+      ],
+      "deployment_status": "Proposed conditional capital deployment"
+    },
+    {
+      "iso": "KOR",
+      "name": "South Korea",
+      "group": "Established hub",
+      "group_full": "Established Manufacturing Hub",
+      "lonlat": [
+        127.8,
+        36.3
+      ],
+      "numeric_id": "410",
+      "risk_2023": 24.66349334168335,
+      "risk_avg_0_100": 22.43709622125444,
+      "risk": 3.0193386599129,
+      "risk_rank": 1,
+      "cluster": 1,
+      "cluster_profile": "Lower Average Risk",
+      "risk_category": "Lower Risk",
+      "opp_category": "Higher Opportunity",
+      "quadrant": "Priority Investment",
+      "opp": 5.782494528560216,
+      "opp_rank": 6,
+      "fdi_21_23": 1.18661952909442,
+      "fdi_23_25": 0.8540464641490167,
+      "mfg_exports": 86.30232236786257,
+      "lpi": 3.8,
+      "fdi_norm": 0.09910247892394024,
+      "mfg_norm": 0.8692779696615973,
+      "lpi_norm": 0.7500000000000001,
+      "fdi_contrib": 0.0396409915695761,
+      "mfg_contrib": 0.304247289381559,
+      "lpi_contrib": 0.1875,
+      "recent_fdi_score": 5.924832672263944,
+      "recent_fdi_rank": 6,
+      "opp_best_rank": 4,
+      "opp_worst_rank": 7,
+      "top5_consistency": 33.33333333333333,
+      "safety": 7.9806613400871,
+      "attractiveness": 7.101394615476346,
+      "cluster_adj": 1.0,
+      "adj_attractiveness": 7.101394615476346,
+      "prelim_weight": 9.623633590198098,
+      "prelim_alloc": 28.8709007705943,
+      "min_weight": 0,
+      "max_weight": 0.15,
+      "final_weight": 10.98672533460133,
+      "final_alloc": 32.96017600380399,
+      "weight_change_pp": 1.36309174440323,
+      "alloc_change_vs_prelim": 4.08927523320969,
+      "final_rank": 3,
+      "alloc_rounded": 32.9602,
+      "scen_min": 31.8153,
+      "scen_max": 34.0186,
+      "stability": "Highly Stable",
+      "target_industries": "Semiconductors; Battery manufacturing",
+      "rationale": "Lowest country risk score in the model",
+      "approach": "Core technology investment",
+      "mitigation": "Diversify semiconductor and battery end markets",
+      "monitoring_indicators": "Semiconductor demand; Export restrictions",
+      "research_status": "Supporting evidence added - sector diligence pending",
+      "research": {
+        "finding": "Specialization in semiconductor wafer fabrication and battery materials.",
+        "implication": "Supports technology-intensive manufacturing exposure.",
+        "org": "OECD; IEA",
+        "year": 2026,
+        "title": "Fit-for-Future Manufacturing SMEs; Global EV Outlook 2026",
+        "urls": [
+          "https://www.oecd.org/en/publications/fit-for-future-manufacturing-smes_19e33bb9-en/full-report/sectoral-analysis_ae8660f6.html",
+          "https://www.iea.org/reports/global-ev-outlook-2026/manufacturing-and-trade"
+        ],
+        "review_date": "2026-11-29",
+        "evidence_type": "Qualitative sector and supply-chain evidence"
+      },
+      "phases": [
+        19.77612,
+        8.24005,
+        4.94403
+      ],
+      "phase_weights": [
+        0.6,
+        0.25,
+        0.15
+      ],
+      "phase_conditions": [
+        "Complete sector, legal, financial and operational due diligence",
+        "Review updated risk indicators, investment milestones and portfolio constraints before additional deployment",
+        "Confirm investment performance, updated opportunity assessment and continued strategic alignment"
+      ],
+      "deployment_status": "Proposed conditional capital deployment"
+    },
+    {
+      "iso": "MYS",
+      "name": "Malaysia",
+      "group": "Diversification destination",
+      "group_full": "Potential Diversification Beneficiary",
+      "lonlat": [
+        101.9,
+        4.2
+      ],
+      "numeric_id": "458",
+      "risk_2023": 33.31100148762718,
+      "risk_avg_0_100": 31.22612604388542,
+      "risk": 3.810351343949687,
+      "risk_rank": 6,
+      "cluster": 1,
+      "cluster_profile": "Lower Average Risk",
+      "risk_category": "Lower Risk",
+      "opp_category": "Higher Opportunity",
+      "quadrant": "Priority Investment",
+      "opp": 6.351744369316634,
+      "opp_rank": 4,
+      "fdi_21_23": 3.838201925188533,
+      "fdi_23_25": 3.72994200116692,
+      "mfg_exports": 68.44562284651637,
+      "lpi": 3.6,
+      "fdi_norm": 0.682750374646256,
+      "mfg_norm": 0.5020136573301942,
+      "lpi_norm": 0.5833333333333336,
+      "fdi_contrib": 0.2731001498585024,
+      "mfg_contrib": 0.175704780065568,
+      "lpi_contrib": 0.1458333333333334,
+      "recent_fdi_score": 7.01343778143308,
+      "recent_fdi_rank": 3,
+      "opp_best_rank": 3,
+      "opp_worst_rank": 7,
+      "top5_consistency": 66.66666666666666,
+      "safety": 7.189648656050313,
+      "attractiveness": 6.854486941356841,
+      "cluster_adj": 1.0,
+      "adj_attractiveness": 6.854486941356841,
+      "prelim_weight": 9.289030443211207,
+      "prelim_alloc": 27.86709132963362,
+      "min_weight": 0,
+      "max_weight": 0.15,
+      "final_weight": 10.65212218761444,
+      "final_alloc": 31.95636656284331,
+      "weight_change_pp": 1.36309174440323,
+      "alloc_change_vs_prelim": 4.089275233209687,
+      "final_rank": 4,
+      "alloc_rounded": 31.9564,
+      "scen_min": 31.3117,
+      "scen_max": 32.7097,
+      "stability": "Highly Stable",
+      "target_industries": "Semiconductor packaging; Electronics",
+      "rationale": "Combination of relatively low risk and high opportunity",
+      "approach": "Core diversification investment",
+      "mitigation": "Diversify suppliers and verify infrastructure capacity",
+      "monitoring_indicators": "Electronics exports; Manufacturing FDI",
+      "research_status": "Supporting evidence added - sector diligence pending",
+      "research": {
+        "finding": "Participation in semiconductor assembly and testing supply chains.",
+        "implication": "Supports electronics supply-chain diversification.",
+        "org": "UNIDO",
+        "year": 2026,
+        "title": "Building Sustainable Supply Chains for Developing Economies: Pathways to 2050",
+        "urls": [
+          "https://www.unido.org/sites/default/files/unido-publications/2026-02/Building%20Sustainable%20Supply%20Chains%20for%20Developing%20Economies%20-%20Pathways%20to%202050.pdf"
+        ],
+        "review_date": "2026-11-29",
+        "evidence_type": "Qualitative sector and supply-chain evidence"
+      },
+      "phases": [
+        19.17384,
+        7.9891,
+        4.79346
+      ],
+      "phase_weights": [
+        0.6,
+        0.25,
+        0.15
+      ],
+      "phase_conditions": [
+        "Complete sector, legal, financial and operational due diligence",
+        "Review updated risk indicators, investment milestones and portfolio constraints before additional deployment",
+        "Confirm investment performance, updated opportunity assessment and continued strategic alignment"
+      ],
+      "deployment_status": "Proposed conditional capital deployment"
+    },
+    {
+      "iso": "JPN",
+      "name": "Japan",
+      "group": "Established hub",
+      "group_full": "Established Manufacturing Hub",
+      "lonlat": [
+        138.3,
+        36.2
+      ],
+      "numeric_id": "392",
+      "risk_2023": 29.766469012665,
+      "risk_avg_0_100": 29.09423876148314,
+      "risk": 3.618481488533483,
+      "risk_rank": 3,
+      "cluster": 1,
+      "cluster_profile": "Lower Average Risk",
+      "risk_category": "Lower Risk",
+      "opp_category": "Higher Opportunity",
+      "quadrant": "Priority Investment",
+      "opp": 5.472855883068959,
+      "opp_rank": 7,
+      "fdi_21_23": 0.7363850804654287,
+      "fdi_23_25": 0.6465126774618843,
+      "mfg_exports": 84.13568940846334,
+      "lpi": 3.9,
+      "fdi_norm": 0.0,
+      "mfg_norm": 0.8247161533552252,
+      "lpi_norm": 0.8333333333333335,
+      "fdi_contrib": 0.0,
+      "mfg_contrib": 0.2886506536743288,
+      "lpi_contrib": 0.2083333333333334,
+      "recent_fdi_score": 5.782860208153927,
+      "recent_fdi_rank": 7,
+      "opp_best_rank": 3,
+      "opp_worst_rank": 8,
+      "top5_consistency": 16.66666666666666,
+      "safety": 7.381518511466517,
+      "attractiveness": 6.618053460107493,
+      "cluster_adj": 1.0,
+      "adj_attractiveness": 6.618053460107493,
+      "prelim_weight": 8.96862166223177,
+      "prelim_alloc": 26.90586498669531,
+      "min_weight": 0,
+      "max_weight": 0.15,
+      "final_weight": 10.331713406635,
+      "final_alloc": 30.995140219905,
+      "weight_change_pp": 1.36309174440323,
+      "alloc_change_vs_prelim": 4.089275233209687,
+      "final_rank": 5,
+      "alloc_rounded": 30.9951,
+      "scen_min": 30.015,
+      "scen_max": 31.9012,
+      "stability": "Highly Stable",
+      "target_industries": "Robotics; Semiconductor equipment",
+      "rationale": "Relatively low country risk and advanced industrial capabilities",
+      "approach": "Core technology investment",
+      "mitigation": "Manage currency exposure and supplier concentration",
+      "monitoring_indicators": "Exchange rates; Machinery orders",
+      "research_status": "Supporting evidence added - sector diligence pending",
+      "research": {
+        "finding": "Specialization in semiconductor equipment and materials.",
+        "implication": "Supports investment in advanced manufacturing technologies.",
+        "org": "OECD",
+        "year": 2026,
+        "title": "Fit-for-Future Manufacturing SMEs: Sectoral Analysis",
+        "urls": [
+          "https://www.oecd.org/en/publications/fit-for-future-manufacturing-smes_19e33bb9-en/full-report/sectoral-analysis_ae8660f6.html"
+        ],
+        "review_date": "2026-11-29",
+        "evidence_type": "Qualitative sector and supply-chain evidence"
+      },
+      "phases": [
+        18.59706,
+        7.748775,
+        4.649265
+      ],
+      "phase_weights": [
+        0.6,
+        0.25,
+        0.15
+      ],
+      "phase_conditions": [
+        "Complete sector, legal, financial and operational due diligence",
+        "Review updated risk indicators, investment milestones and portfolio constraints before additional deployment",
+        "Confirm investment performance, updated opportunity assessment and continued strategic alignment"
+      ],
+      "deployment_status": "Proposed conditional capital deployment"
+    },
+    {
+      "iso": "VNM",
+      "name": "Vietnam",
+      "group": "Diversification destination",
+      "group_full": "Potential Diversification Beneficiary",
+      "lonlat": [
+        105.8,
+        16.0
+      ],
+      "numeric_id": "704",
+      "risk_2023": 32.68397787114255,
+      "risk_avg_0_100": 30.64582446634708,
+      "risk": 3.758124201971238,
+      "risk_rank": 5,
+      "cluster": 2,
+      "cluster_profile": "Higher Average Risk",
+      "risk_category": "Lower Risk",
+      "opp_category": "Higher Opportunity",
+      "quadrant": "Priority Investment",
+      "opp": 7.265850239526626,
+      "opp_rank": 2,
+      "fdi_21_23": 4.289069105493193,
+      "fdi_23_25": 4.25717030562927,
+      "mfg_exports": 85.72277709565556,
+      "lpi": 3.3,
+      "fdi_norm": 0.7819921260708755,
+      "mfg_norm": 0.8573582811655467,
+      "lpi_norm": 0.3333333333333333,
+      "fdi_contrib": 0.3127968504283503,
+      "mfg_contrib": 0.3000753984079413,
+      "lpi_contrib": 0.08333333333333333,
+      "recent_fdi_score": 8.050678585671472,
+      "recent_fdi_rank": 1,
+      "opp_best_rank": 1,
+      "opp_worst_rank": 7,
+      "top5_consistency": 83.33333333333334,
+      "safety": 7.241875798028762,
+      "attractiveness": 7.251465574627908,
+      "cluster_adj": 0.85,
+      "adj_attractiveness": 6.163745738433721,
+      "prelim_weight": 8.352955122442838,
+      "prelim_alloc": 25.05886536732852,
+      "min_weight": 0,
+      "max_weight": 0.15,
+      "final_weight": 9.716046866846066,
+      "final_alloc": 29.1481406005382,
+      "weight_change_pp": 1.363091744403228,
+      "alloc_change_vs_prelim": 4.08927523320968,
+      "final_rank": 6,
+      "alloc_rounded": 29.1481,
+      "scen_min": 24.87,
+      "scen_max": 32.8093,
+      "stability": "Assumption Sensitive",
+      "target_industries": "Electronics assembly; Textiles",
+      "rationale": "High opportunity score but assumption-sensitive allocation",
+      "approach": "Phased growth investment",
+      "mitigation": "Use milestone-based capital deployment and supplier audits",
+      "monitoring_indicators": "Manufacturing FDI; Export growth; Infrastructure capacity",
+      "research_status": "Supporting evidence added - sector diligence pending",
+      "research": {
+        "finding": "Growing electronics investment and established apparel supply-chain participation.",
+        "implication": "Supports phased manufacturing diversification investments.",
+        "org": "Global Affairs Canada; UNIDO",
+        "year": 2026,
+        "title": "Exploring China's Investment Landscape; Building Sustainable Supply Chains",
+        "urls": [
+          "https://international.canada.ca/en/global-affairs/corporate/reports/chief-economist/international-investment/2026-07-foreign-investment",
+          "https://www.unido.org/sites/default/files/unido-publications/2026-02/Building%20Sustainable%20Supply%20Chains%20for%20Developing%20Economies%20-%20Pathways%20to%202050.pdf"
+        ],
+        "review_date": "2026-11-29",
+        "evidence_type": "Qualitative sector and supply-chain evidence"
+      },
+      "phases": [
+        8.74443,
+        10.201835,
+        10.201835
+      ],
+      "phase_weights": [
+        0.3,
+        0.35,
+        0.35
+      ],
+      "phase_conditions": [
+        "Complete sector, legal, financial and operational due diligence",
+        "Review updated risk indicators, investment milestones and portfolio constraints before additional deployment",
+        "Confirm investment performance, updated opportunity assessment and continued strategic alignment"
+      ],
+      "deployment_status": "Proposed conditional capital deployment"
+    },
+    {
+      "iso": "USA",
+      "name": "United States",
+      "group": "Established hub",
+      "group_full": "Established Manufacturing Hub",
+      "lonlat": [
+        -98.6,
+        39.8
+      ],
+      "numeric_id": "840",
+      "risk_2023": 37.25544163619863,
+      "risk_avg_0_100": 39.64061946280162,
+      "risk": 4.567655751652145,
+      "risk_rank": 7,
+      "cluster": 1,
+      "cluster_profile": "Lower Average Risk",
+      "risk_category": "Lower Risk",
+      "opp_category": "Lower Opportunity",
+      "quadrant": "Defensive Investment",
+      "opp": 4.163161108554474,
+      "opp_rank": 11,
+      "fdi_21_23": 1.63540500200466,
+      "fdi_23_25": 1.0345474493761,
+      "mfg_exports": 55.81853464658351,
+      "lpi": 3.8,
+      "fdi_norm": 0.1978860193791203,
+      "mfg_norm": 0.2423083932665526,
+      "lpi_norm": 0.7500000000000001,
+      "fdi_contrib": 0.07915440775164811,
+      "mfg_contrib": 0.08480793764329342,
+      "lpi_contrib": 0.1875,
+      "recent_fdi_score": 4.114349226879012,
+      "recent_fdi_rank": 11,
+      "opp_best_rank": 9,
+      "opp_worst_rank": 11,
+      "top5_consistency": 0.0,
+      "safety": 6.432344248347855,
+      "attractiveness": 5.524670992430503,
+      "cluster_adj": 1.0,
+      "adj_attractiveness": 5.524670992430503,
+      "prelim_weight": 7.486896900740798,
+      "prelim_alloc": 22.4606907022224,
+      "min_weight": 0,
+      "max_weight": 0.15,
+      "final_weight": 6.635685518029569,
+      "final_alloc": 19.90705655408871,
+      "weight_change_pp": -0.8512113827112291,
+      "alloc_change_vs_prelim": -2.553634148133689,
+      "final_rank": 7,
+      "alloc_rounded": 19.9071,
+      "scen_min": 17.715,
+      "scen_max": 22.8033,
+      "stability": "Assumption Sensitive",
+      "target_industries": "Advanced manufacturing; Semiconductors",
+      "rationale": "Defensive allocation within the risk-opportunity framework",
+      "approach": "Defensive strategic investment",
+      "mitigation": "Evaluate labor costs and policy-dependent incentives",
+      "monitoring_indicators": "Manufacturing investment; Industrial policy",
+      "research_status": "Supporting evidence added - sector diligence pending",
+      "research": {
+        "finding": "Strength in research-intensive semiconductor design.",
+        "implication": "Supports selective advanced technology investment.",
+        "org": "OECD",
+        "year": 2026,
+        "title": "Fit-for-Future Manufacturing SMEs: Sectoral Analysis",
+        "urls": [
+          "https://www.oecd.org/en/publications/fit-for-future-manufacturing-smes_19e33bb9-en/full-report/sectoral-analysis_ae8660f6.html"
+        ],
+        "review_date": "2026-11-29",
+        "evidence_type": "Qualitative sector and supply-chain evidence"
+      },
+      "phases": [
+        5.97213,
+        6.967485,
+        6.967485
+      ],
+      "phase_weights": [
+        0.3,
+        0.35,
+        0.35
+      ],
+      "phase_conditions": [
+        "Complete sector, legal, financial and operational due diligence",
+        "Review updated risk indicators, investment milestones and portfolio constraints before additional deployment",
+        "Confirm investment performance, updated opportunity assessment and continued strategic alignment"
+      ],
+      "deployment_status": "Proposed conditional capital deployment"
+    },
+    {
+      "iso": "CHN",
+      "name": "China",
+      "group": "Established hub",
+      "group_full": "Established Manufacturing Hub",
+      "lonlat": [
+        104.2,
+        35.9
+      ],
+      "numeric_id": "156",
+      "risk_2023": 42.06407668774558,
+      "risk_avg_0_100": 41.13420908555727,
+      "risk": 4.702078817700153,
+      "risk_rank": 8,
+      "cluster": 2,
+      "cluster_profile": "Higher Average Risk",
+      "risk_category": "Higher Risk",
+      "opp_category": "Higher Opportunity",
+      "quadrant": "Selective Opportunity",
+      "opp": 5.914292805812575,
+      "opp_rank": 5,
+      "fdi_21_23": 1.069916724212369,
+      "fdi_23_25": 0.306293542930095,
+      "mfg_exports": 92.6581373441536,
+      "lpi": 3.7,
+      "fdi_norm": 0.07341466828127081,
+      "mfg_norm": 1.0,
+      "lpi_norm": 0.6666666666666671,
+      "fdi_contrib": 0.02936586731250833,
+      "mfg_contrib": 0.35,
+      "lpi_contrib": 0.1666666666666668,
+      "recent_fdi_score": 5.65,
+      "recent_fdi_rank": 8,
+      "opp_best_rank": 4,
+      "opp_worst_rank": 8,
+      "top5_consistency": 66.66666666666666,
+      "safety": 6.297921182299847,
+      "attractiveness": 6.144469831704939,
+      "cluster_adj": 0.85,
+      "adj_attractiveness": 5.222799356949198,
+      "prelim_weight": 7.077807958575168,
+      "prelim_alloc": 21.2334238757255,
+      "min_weight": 0,
+      "max_weight": 0.05,
+      "final_weight": 5.0,
+      "final_alloc": 15.0,
+      "weight_change_pp": -2.077807958575168,
+      "alloc_change_vs_prelim": -6.233423875725505,
+      "final_rank": 8,
+      "alloc_rounded": 15.0,
+      "scen_min": 15.0,
+      "scen_max": 15.0,
+      "stability": "Constraint Fixed",
+      "target_industries": "Industrial automation; Existing supply-chain assets",
+      "rationale": "Retain selective access while limiting country concentration",
+      "approach": "Capped selective investment",
+      "mitigation": "Maintain 5% portfolio cap and diversify sourcing",
+      "monitoring_indicators": "Trade restrictions; Geopolitical developments",
+      "research_status": "Supporting evidence added - sector diligence pending",
+      "research": {
+        "finding": "Produced 70% of electric cars and over 80% of battery cells globally in 2025.",
+        "implication": "Supports retaining selective exposure while managing concentration risk.",
+        "org": "IEA",
+        "year": 2026,
+        "title": "Global EV Outlook 2026: Manufacturing and Trade",
+        "urls": [
+          "https://www.iea.org/reports/global-ev-outlook-2026/manufacturing-and-trade"
+        ],
+        "review_date": "2026-11-29",
+        "evidence_type": "Qualitative sector and supply-chain evidence"
+      },
+      "phases": [
+        6.0,
+        4.5,
+        4.5
+      ],
+      "phase_weights": [
+        0.4,
+        0.3,
+        0.3
+      ],
+      "phase_conditions": [
+        "Complete sector, legal, financial and operational due diligence",
+        "Review updated risk indicators, investment milestones and portfolio constraints before additional deployment",
+        "Confirm investment performance, updated opportunity assessment and continued strategic alignment"
+      ],
+      "deployment_status": "Proposed conditional capital deployment"
+    },
+    {
+      "iso": "THA",
+      "name": "Thailand",
+      "group": "Diversification destination",
+      "group_full": "Potential Diversification Beneficiary",
+      "lonlat": [
+        101.0,
+        15.9
+      ],
+      "numeric_id": "764",
+      "risk_2023": 41.61350884902959,
+      "risk_avg_0_100": 41.59264910856936,
+      "risk": 4.743338419771243,
+      "risk_rank": 9,
+      "cluster": 2,
+      "cluster_profile": "Higher Average Risk",
+      "risk_category": "Higher Risk",
+      "opp_category": "Lower Opportunity",
+      "quadrant": "Limited Exposure",
+      "opp": 5.403286637723982,
+      "opp_rank": 8,
+      "fdi_21_23": 2.476747227652887,
+      "fdi_23_25": 2.636586193260877,
+      "mfg_exports": 73.351982522602,
+      "lpi": 3.5,
+      "fdi_norm": 0.3830764250422632,
+      "mfg_norm": 0.6029242881180426,
+      "lpi_norm": 0.5000000000000002,
+      "fdi_contrib": 0.1532305700169053,
+      "mfg_contrib": 0.2110235008413149,
+      "lpi_contrib": 0.1250000000000001,
+      "recent_fdi_score": 6.147551223047937,
+      "recent_fdi_rank": 5,
+      "opp_best_rank": 5,
+      "opp_worst_rank": 8,
+      "top5_consistency": 33.33333333333333,
+      "safety": 6.256661580228757,
+      "attractiveness": 5.915311603226847,
+      "cluster_adj": 0.85,
+      "adj_attractiveness": 5.02801486274282,
+      "prelim_weight": 6.813840850310406,
+      "prelim_alloc": 20.44152255093121,
+      "min_weight": 0,
+      "max_weight": 0.05,
+      "final_weight": 5.0,
+      "final_alloc": 15.0,
+      "weight_change_pp": -1.813840850310406,
+      "alloc_change_vs_prelim": -5.441522550931214,
+      "final_rank": 8,
+      "alloc_rounded": 15.0,
+      "scen_min": 15.0,
+      "scen_max": 15.0,
+      "stability": "Constraint Fixed",
+      "target_industries": "Automotive components; EV supply chains",
+      "rationale": "Selective sector opportunities within limited exposure",
+      "approach": "Capped sector-specific investment",
+      "mitigation": "Monitor automotive demand and policy changes",
+      "monitoring_indicators": "Vehicle production; EV investment",
+      "research_status": "Supporting evidence added - sector diligence pending",
+      "research": {
+        "finding": "Established automotive manufacturing ecosystem transitioning toward EV production.",
+        "implication": "Supports selective automotive and EV investments.",
+        "org": "OECD",
+        "year": 2026,
+        "title": "Critical Minerals in Southeast Asia and India",
+        "urls": [
+          "https://www.oecd.org/en/publications/critical-minerals-in-southeast-asia-and-india_ba1f1e55-en/full-report/component-12.html"
+        ],
+        "review_date": "2026-11-29",
+        "evidence_type": "Qualitative sector and supply-chain evidence"
+      },
+      "phases": [
+        6.0,
+        4.5,
+        4.5
+      ],
+      "phase_weights": [
+        0.4,
+        0.3,
+        0.3
+      ],
+      "phase_conditions": [
+        "Complete sector, legal, financial and operational due diligence",
+        "Review updated risk indicators, investment milestones and portfolio constraints before additional deployment",
+        "Confirm investment performance, updated opportunity assessment and continued strategic alignment"
+      ],
+      "deployment_status": "Proposed conditional capital deployment"
+    },
+    {
+      "iso": "MEX",
+      "name": "Mexico",
+      "group": "Diversification destination",
+      "group_full": "Potential Diversification Beneficiary",
+      "lonlat": [
+        -102.5,
+        23.6
+      ],
+      "numeric_id": "484",
+      "risk_2023": 48.14690708989527,
+      "risk_avg_0_100": 49.46324857389023,
+      "risk": 5.451692371650121,
+      "risk_rank": 12,
+      "cluster": 2,
+      "cluster_profile": "Higher Average Risk",
+      "risk_category": "Higher Risk",
+      "opp_category": "Lower Opportunity",
+      "quadrant": "Limited Exposure",
+      "opp": 4.443537651055046,
+      "opp_rank": 9,
+      "fdi_21_23": 2.363549531833147,
+      "fdi_23_25": 2.210200571372567,
+      "mfg_exports": 77.28717829136734,
+      "lpi": 2.9,
+      "fdi_norm": 0.3581601346553884,
+      "mfg_norm": 0.6838606877129041,
+      "lpi_norm": 0.0,
+      "fdi_contrib": 0.1432640538621554,
+      "mfg_contrib": 0.2393512406995164,
+      "lpi_contrib": 0.0,
+      "recent_fdi_score": 4.888982501930099,
+      "recent_fdi_rank": 9,
+      "opp_best_rank": 9,
+      "opp_worst_rank": 12,
+      "top5_consistency": 0.0,
+      "safety": 5.548307628349879,
+      "attractiveness": 5.106399637431946,
+      "cluster_adj": 0.85,
+      "adj_attractiveness": 4.340439691817154,
+      "prelim_weight": 5.882056057463403,
+      "prelim_alloc": 17.64616817239021,
+      "min_weight": 0,
+      "max_weight": 0.05,
+      "final_weight": 5.0,
+      "final_alloc": 15.0,
+      "weight_change_pp": -0.8820560574634033,
+      "alloc_change_vs_prelim": -2.646168172390212,
+      "final_rank": 8,
+      "alloc_rounded": 15.0,
+      "scen_min": 14.2066,
+      "scen_max": 15.0,
+      "stability": "Highly Stable",
+      "target_industries": "Automotive manufacturing; Nearshoring",
+      "rationale": "Potential regional supply-chain diversification",
+      "approach": "Selective nearshoring investment",
+      "mitigation": "Conduct security, infrastructure and trade-policy due diligence",
+      "monitoring_indicators": "US-Mexico trade policy; Manufacturing exports",
+      "research_status": "Supporting evidence added - sector diligence pending",
+      "research": {
+        "finding": "Automotive investment benefits from proximity to the United States.",
+        "implication": "Supports selective North American nearshoring exposure.",
+        "org": "Global Affairs Canada",
+        "year": 2026,
+        "title": "Exploring China's Investment Landscape: Decoding the Narratives",
+        "urls": [
+          "https://international.canada.ca/en/global-affairs/corporate/reports/chief-economist/international-investment/2026-07-foreign-investment"
+        ],
+        "review_date": "2026-11-29",
+        "evidence_type": "Qualitative sector and supply-chain evidence"
+      },
+      "phases": [
+        9.0,
+        3.75,
+        2.25
+      ],
+      "phase_weights": [
+        0.6,
+        0.25,
+        0.15
+      ],
+      "phase_conditions": [
+        "Complete sector, legal, financial and operational due diligence",
+        "Review updated risk indicators, investment milestones and portfolio constraints before additional deployment",
+        "Confirm investment performance, updated opportunity assessment and continued strategic alignment"
+      ],
+      "deployment_status": "Proposed conditional capital deployment"
+    },
+    {
+      "iso": "IND",
+      "name": "India",
+      "group": "Diversification destination",
+      "group_full": "Potential Diversification Beneficiary",
+      "lonlat": [
+        78.9,
+        22.6
+      ],
+      "numeric_id": "356",
+      "risk_2023": 48.29450343231522,
+      "risk_avg_0_100": 47.09978517742937,
+      "risk": 5.238980665968644,
+      "risk_rank": 11,
+      "cluster": 2,
+      "cluster_profile": "Higher Average Risk",
+      "risk_category": "Higher Risk",
+      "opp_category": "Lower Opportunity",
+      "quadrant": "Limited Exposure",
+      "opp": 3.680255562750162,
+      "opp_rank": 12,
+      "fdi_21_23": 1.250359474576522,
+      "fdi_23_25": 0.8516736010132676,
+      "mfg_exports": 64.65066036192393,
+      "lpi": 3.4,
+      "fdi_norm": 0.1131324729037176,
+      "mfg_norm": 0.4239614794592949,
+      "lpi_norm": 0.4166666666666667,
+      "fdi_contrib": 0.04525298916148703,
+      "mfg_contrib": 0.1483865178107532,
+      "lpi_contrib": 0.1041666666666667,
+      "recent_fdi_score": 3.769923598604113,
+      "recent_fdi_rank": 12,
+      "opp_best_rank": 11,
+      "opp_worst_rank": 12,
+      "top5_consistency": 0.0,
+      "safety": 5.761019334031356,
+      "attractiveness": 4.928713825518878,
+      "cluster_adj": 0.85,
+      "adj_attractiveness": 4.189406751691046,
+      "prelim_weight": 5.677379968536258,
+      "prelim_alloc": 17.03213990560878,
+      "min_weight": 0,
+      "max_weight": 0.05,
+      "final_weight": 4.826168547089489,
+      "final_alloc": 14.47850564126847,
+      "weight_change_pp": -0.8512114214467692,
+      "alloc_change_vs_prelim": -2.553634264340308,
+      "final_rank": 11,
+      "alloc_rounded": 14.4785,
+      "scen_min": 13.6583,
+      "scen_max": 15.0,
+      "stability": "Highly Stable",
+      "target_industries": "Electronics; Pharmaceuticals",
+      "rationale": "Long-term diversification potential with elevated model risk",
+      "approach": "Phased selective investment",
+      "mitigation": "Use local partnerships and milestone-based deployment",
+      "monitoring_indicators": "Manufacturing FDI; Logistics performance",
+      "research_status": "Supporting evidence added - sector diligence pending",
+      "research": {
+        "finding": "Established participation in global apparel supply chains.",
+        "implication": "Supports further investigation of manufacturing diversification.",
+        "org": "UNIDO",
+        "year": 2026,
+        "title": "Building Sustainable Supply Chains for Developing Economies: Pathways to 2050",
+        "urls": [
+          "https://www.unido.org/sites/default/files/unido-publications/2026-02/Building%20Sustainable%20Supply%20Chains%20for%20Developing%20Economies%20-%20Pathways%20to%202050.pdf"
+        ],
+        "review_date": "2026-11-29",
+        "evidence_type": "Qualitative sector and supply-chain evidence"
+      },
+      "phases": [
+        8.6871,
+        3.619625,
+        2.171775
+      ],
+      "phase_weights": [
+        0.6,
+        0.25,
+        0.15
+      ],
+      "phase_conditions": [
+        "Complete sector, legal, financial and operational due diligence",
+        "Review updated risk indicators, investment milestones and portfolio constraints before additional deployment",
+        "Confirm investment performance, updated opportunity assessment and continued strategic alignment"
+      ],
+      "deployment_status": "Proposed conditional capital deployment"
+    },
+    {
+      "iso": "TUR",
+      "name": "Turkey",
+      "group": "Diversification destination",
+      "group_full": "Potential Diversification Beneficiary",
+      "lonlat": [
+        35.2,
+        39.0
+      ],
+      "numeric_id": "792",
+      "risk_2023": 63.32787548988448,
+      "risk_avg_0_100": 61.29653457195239,
+      "risk": 6.516688111475714,
+      "risk_rank": 13,
+      "cluster": 2,
+      "cluster_profile": "Higher Average Risk",
+      "risk_category": "Higher Risk",
+      "opp_category": "Lower Opportunity",
+      "quadrant": "Limited Exposure",
+      "opp": 4.426259519318862,
+      "opp_rank": 10,
+      "fdi_21_23": 1.353639782361417,
+      "fdi_23_25": 0.8669220541889647,
+      "mfg_exports": 74.90215493545134,
+      "lpi": 3.4,
+      "fdi_norm": 0.1358658167353107,
+      "mfg_norm": 0.6348071679592834,
+      "lpi_norm": 0.4166666666666667,
+      "fdi_contrib": 0.05434632669412429,
+      "mfg_contrib": 0.2221825087857492,
+      "lpi_contrib": 0.1041666666666667,
+      "recent_fdi_score": 4.447981757753967,
+      "recent_fdi_rank": 10,
+      "opp_best_rank": 9,
+      "opp_worst_rank": 10,
+      "top5_consistency": 0.0,
+      "safety": 4.483311888524286,
+      "attractiveness": 4.460490940842116,
+      "cluster_adj": 0.85,
+      "adj_attractiveness": 3.791417299715799,
+      "prelim_weight": 5.138034548944108,
+      "prelim_alloc": 15.41410364683233,
+      "min_weight": 0,
+      "max_weight": 0.05,
+      "final_weight": 4.286823149025304,
+      "final_alloc": 12.86046944707591,
+      "weight_change_pp": -0.851211399918804,
+      "alloc_change_vs_prelim": -2.553634199756416,
+      "final_rank": 12,
+      "alloc_rounded": 12.8605,
+      "scen_min": 11.6333,
+      "scen_max": 14.3291,
+      "stability": "Assumption Sensitive",
+      "target_industries": "Textiles; Automotive components",
+      "rationale": "Highest country risk score requires cautious exposure",
+      "approach": "Limited opportunistic investment",
+      "mitigation": "Manage currency and inflation exposure",
+      "monitoring_indicators": "Inflation; Exchange-rate volatility",
+      "research_status": "Supporting evidence added - sector diligence pending",
+      "research": {
+        "finding": "Participation in European apparel supply chains and established vehicle production.",
+        "implication": "Supports selective manufacturing exposure subject to macroeconomic risk.",
+        "org": "UNIDO; OECD",
+        "year": 2026,
+        "title": "Building Sustainable Supply Chains; The Future of the Automotive Value Chain (2024)",
+        "urls": [
+          "https://www.unido.org/sites/default/files/unido-publications/2026-02/Building%20Sustainable%20Supply%20Chains%20for%20Developing%20Economies%20-%20Pathways%20to%202050.pdf",
+          "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/11/the-future-of-the-automotive-value-chain_91460165/cb730d65-en.pdf"
+        ],
+        "review_date": "2026-11-29",
+        "evidence_type": "Qualitative sector and supply-chain evidence"
+      },
+      "phases": [
+        3.85815,
+        4.501175,
+        4.501175
+      ],
+      "phase_weights": [
+        0.3,
+        0.35,
+        0.35
+      ],
+      "phase_conditions": [
+        "Complete sector, legal, financial and operational due diligence",
+        "Review updated risk indicators, investment milestones and portfolio constraints before additional deployment",
+        "Confirm investment performance, updated opportunity assessment and continued strategic alignment"
+      ],
+      "deployment_status": "Proposed conditional capital deployment"
+    },
+    {
+      "iso": "IDN",
+      "name": "Indonesia",
+      "group": "Diversification destination",
+      "group_full": "Potential Diversification Beneficiary",
+      "lonlat": [
+        113.9,
+        -0.8
+      ],
+      "numeric_id": "360",
+      "risk_2023": 42.78331463633273,
+      "risk_avg_0_100": 43.79017112564947,
+      "risk": 4.941115401308453,
+      "risk_rank": 10,
+      "cluster": 2,
+      "cluster_profile": "Higher Average Risk",
+      "risk_category": "Higher Risk",
+      "opp_category": "Lower Opportunity",
+      "quadrant": "Limited Exposure",
+      "opp": 1.985852964256971,
+      "opp_rank": 13,
+      "fdi_21_23": 1.743888768052373,
+      "fdi_23_25": 1.626610385995073,
+      "mfg_exports": 44.03729692546053,
+      "lpi": 3.0,
+      "fdi_norm": 0.2217647122936031,
+      "mfg_norm": 0.0,
+      "lpi_norm": 0.08333333333333343,
+      "fdi_contrib": 0.08870588491744123,
+      "mfg_contrib": 0.0,
+      "lpi_contrib": 0.02083333333333336,
+      "recent_fdi_score": 2.390559705609915,
+      "recent_fdi_rank": 13,
+      "opp_best_rank": 13,
+      "opp_worst_rank": 13,
+      "top5_consistency": 0.0,
+      "safety": 6.058884598691547,
+      "attractiveness": 4.429671944917716,
+      "cluster_adj": 0.85,
+      "adj_attractiveness": 3.765221153180059,
+      "prelim_weight": 5.102534181849217,
+      "prelim_alloc": 15.30760254554765,
+      "min_weight": 0,
+      "max_weight": 0.05,
+      "final_weight": 4.251322785855619,
+      "final_alloc": 12.75396835756686,
+      "weight_change_pp": -0.8512113959935981,
+      "alloc_change_vs_prelim": -2.553634187980792,
+      "final_rank": 13,
+      "alloc_rounded": 12.754,
+      "scen_min": 11.3293,
+      "scen_max": 14.2016,
+      "stability": "Assumption Sensitive",
+      "target_industries": "Battery materials; Mineral processing",
+      "rationale": "Sector-specific potential despite low aggregate opportunity score",
+      "approach": "Limited sector-specific investment",
+      "mitigation": "Conduct environmental and regulatory due diligence",
+      "monitoring_indicators": "Commodity prices; Mineral processing regulations",
+      "research_status": "Supporting evidence added - sector diligence pending",
+      "research": {
+        "finding": "Nickel processing capabilities support potential EV battery supply-chain development.",
+        "implication": "Supports selective battery-material investment subject to environmental and regulatory diligence.",
+        "org": "OECD",
+        "year": 2026,
+        "title": "Critical Minerals in Southeast Asia and India",
+        "urls": [
+          "https://www.oecd.org/en/publications/critical-minerals-in-southeast-asia-and-india_ba1f1e55-en/full-report/component-12.html"
+        ],
+        "review_date": "2026-11-29",
+        "evidence_type": "Qualitative sector and supply-chain evidence"
+      },
+      "phases": [
+        3.8262,
+        4.4639,
+        4.4639
+      ],
+      "phase_weights": [
+        0.3,
+        0.35,
+        0.35
+      ],
+      "phase_conditions": [
+        "Complete sector, legal, financial and operational due diligence",
+        "Review updated risk indicators, investment milestones and portfolio constraints before additional deployment",
+        "Confirm investment performance, updated opportunity assessment and continued strategic alignment"
+      ],
+      "deployment_status": "Proposed conditional capital deployment"
+    }
+  ],
+  "panel": [
+    {
+      "country": "China",
+      "iso": "CHN",
+      "year": 2020,
+      "raw": [
+        2.337,
+        2.503,
+        5.617,
+        70.612,
+        1.491,
+        -0.311,
+        -0.024,
+        0.073
+      ],
+      "norm": [
+        46.982395239275974,
+        0.6717044500419816,
+        38.15702479338843,
+        22.92859544566324,
+        45.05420623581814,
+        67.90123456790123,
+        83.22182192485846,
+        63.6461318051576
+      ],
+      "score": 43.78050793135463
+    },
+    {
+      "country": "China",
+      "iso": "CHN",
+      "year": 2021,
+      "raw": [
+        8.556,
+        0.924,
+        5.117,
+        72.081,
+        1.635,
+        -0.275,
+        -0.036,
+        0.052
+      ],
+      "norm": [
+        16.141829903297797,
+        1.48714226757176,
+        34.02479338842975,
+        23.644444011285948,
+        43.84402050592487,
+        66.3686675180928,
+        83.83942357179619,
+        64.39828080229228
+      ],
+      "score": 38.75696438188155
+    },
+    {
+      "country": "China",
+      "iso": "CHN",
+      "year": 2022,
+      "raw": [
+        3.112,
+        1.951,
+        5.583,
+        77.253,
+        2.203,
+        -0.254,
+        -0.106,
+        0.039
+      ],
+      "norm": [
+        43.13910240515745,
+        0.025615847671092224,
+        37.876033057851245,
+        26.164776741987517,
+        39.070510126901425,
+        65.47467007237123,
+        87.44209984559959,
+        64.86389684813754
+      ],
+      "score": 43.14587874792707
+    },
+    {
+      "country": "China",
+      "iso": "CHN",
+      "year": 2023,
+      "raw": [
+        5.377,
+        0.236,
+        5.217,
+        84.084,
+        1.399,
+        -0.189,
+        -0.107,
+        0.102
+      ],
+      "norm": [
+        31.90676915447558,
+        2.4662368896668516,
+        34.85123966942149,
+        29.493545667629906,
+        45.82738045213883,
+        62.70753512132823,
+        87.49356664951105,
+        62.60744985673353
+      ],
+      "score": 42.06407668774558
+    },
+    {
+      "country": "China",
+      "iso": "CHN",
+      "year": 2024,
+      "raw": [
+        5.0,
+        0.22,
+        5.117,
+        90.505,
+        2.422,
+        -0.067,
+        -0.098,
+        0.08
+      ],
+      "norm": [
+        33.77634515249194,
+        2.4890065320411563,
+        34.02479338842975,
+        32.62252023527004,
+        37.2300193293554,
+        57.51383567475521,
+        87.03036541430778,
+        63.39541547277937
+      ],
+      "score": 41.12831549967098
+    },
+    {
+      "country": "China",
+      "iso": "CHN",
+      "year": 2025,
+      "raw": [
+        4.996,
+        0.05,
+        5.1,
+        98.609,
+        3.691,
+        0.022,
+        -0.111,
+        0.071
+      ],
+      "norm": [
+        33.79618150260352,
+        2.730933982268141,
+        33.88429752066116,
+        36.5716262773438,
+        26.56525758467098,
+        53.72498935717326,
+        87.69943386515698,
+        63.717765042979956
+      ],
+      "score": 40.21023506925522
+    },
+    {
+      "country": "Germany",
+      "iso": "DEU",
+      "year": 2020,
+      "raw": [
+        -4.033,
+        0.367,
+        3.625,
+        67.514,
+        6.269,
+        0.7,
+        1.548,
+        1.85
+      ],
+      "norm": [
+        78.57178279196629,
+        2.279810442727234,
+        21.694214876033058,
+        21.418929784465742,
+        4.899571392553997,
+        24.861643252447852,
+        2.3160061760164656,
+        0.0
+      ],
+      "score": 21.96080418520142
+    },
+    {
+      "country": "Germany",
+      "iso": "DEU",
+      "year": 2021,
+      "raw": [
+        3.96,
+        3.206,
+        3.6,
+        67.375,
+        6.852,
+        0.695,
+        1.593,
+        1.824
+      ],
+      "norm": [
+        38.93379618150261,
+        1.6721456118629838,
+        21.487603305785125,
+        21.351194624069862,
+        0.0,
+        25.074499787143466,
+        0.0,
+        0.9312320916905453
+      ],
+      "score": 15.296628970434403
+    },
+    {
+      "country": "Germany",
+      "iso": "DEU",
+      "year": 2022,
+      "raw": [
+        1.868,
+        8.666,
+        3.142,
+        64.055,
+        4.053,
+        0.563,
+        1.534,
+        1.821
+      ],
+      "norm": [
+        49.30820728985867,
+        9.442286072094381,
+        17.702479338842974,
+        19.733347627563827,
+        23.522985124800407,
+        30.693912303107705,
+        3.0365414307771457,
+        1.038681948424074
+      ],
+      "score": 20.90673177817815
+    },
+    {
+      "country": "Germany",
+      "iso": "DEU",
+      "year": 2023,
+      "raw": [
+        -1.017,
+        6.019,
+        3.083,
+        61.824,
+        5.463,
+        0.534,
+        1.372,
+        1.71
+      ],
+      "norm": [
+        63.61517480783536,
+        5.675333361795387,
+        17.214876033057852,
+        18.646173938044257,
+        11.67324985292882,
+        31.928480204342268,
+        11.37416366443643,
+        5.0143266475644745
+      ],
+      "score": 22.507435966601346
+    },
+    {
+      "country": "Germany",
+      "iso": "DEU",
+      "year": 2024,
+      "raw": [
+        0.007,
+        2.493,
+        3.392,
+        61.406,
+        5.815,
+        0.195,
+        1.354,
+        1.764
+      ],
+      "norm": [
+        58.537069179271015,
+        0.657473423558041,
+        19.768595041322314,
+        18.442481153544403,
+        8.715018068745271,
+        46.360153256704976,
+        12.300566134843018,
+        3.0802292263610345
+      ],
+      "score": 22.986017399088926
+    },
+    {
+      "country": "Germany",
+      "iso": "DEU",
+      "year": 2025,
+      "raw": [
+        0.229,
+        2.264,
+        3.767,
+        62.658,
+        4.462,
+        0.208,
+        1.216,
+        1.676
+      ],
+      "norm": [
+        57.43615174807836,
+        0.3315829170758082,
+        22.867768595041323,
+        19.05258490041957,
+        20.085721489200775,
+        45.806726266496376,
+        19.402985074626866,
+        6.232091690544419
+      ],
+      "score": 25.25291355975185
+    },
+    {
+      "country": "Japan",
+      "iso": "JPN",
+      "year": 2020,
+      "raw": [
+        -4.283,
+        -0.02,
+        2.8,
+        228.771,
+        2.889,
+        1.119,
+        1.376,
+        1.431
+      ],
+      "norm": [
+        79.81155467394,
+        2.8305511676557233,
+        14.876033057851238,
+        100.0,
+        33.30531977477099,
+        7.0242656449553005,
+        11.168296448790533,
+        15.007163323782239
+      ],
+      "score": 35.88563698350215
+    },
+    {
+      "country": "Japan",
+      "iso": "JPN",
+      "year": 2021,
+      "raw": [
+        3.586,
+        -0.245,
+        2.817,
+        222.637,
+        3.754,
+        1.144,
+        1.4,
+        1.457
+      ],
+      "norm": [
+        40.788494916935285,
+        3.15074926354438,
+        15.016528925619838,
+        97.01088148296144,
+        26.035801327842677,
+        5.959982971477229,
+        9.933093154915081,
+        14.075931232091692
+      ],
+      "score": 28.54265175928468
+    },
+    {
+      "country": "Japan",
+      "iso": "JPN",
+      "year": 2022,
+      "raw": [
+        1.241,
+        2.503,
+        2.592,
+        227.987,
+        2.023,
+        1.265,
+        1.412,
+        1.443
+      ],
+      "norm": [
+        52.417555169848754,
+        0.6717044500419816,
+        13.15702479338843,
+        99.61795420323473,
+        40.58324228926801,
+        0.808854831843343,
+        9.315491507977356,
+        14.577363896848139
+      ],
+      "score": 30.790722546993514
+    },
+    {
+      "country": "Japan",
+      "iso": "JPN",
+      "year": 2023,
+      "raw": [
+        0.896,
+        3.255,
+        2.567,
+        220.078,
+        3.591,
+        1.284,
+        1.349,
+        1.367
+      ],
+      "norm": [
+        54.12844036697248,
+        1.741877641634291,
+        12.950413223140497,
+        95.76387230704007,
+        27.405664341541303,
+        0.0,
+        12.55790015440041,
+        17.299426934097426
+      ],
+      "score": 29.766469012664995
+    },
+    {
+      "country": "Japan",
+      "iso": "JPN",
+      "year": 2024,
+      "raw": [
+        0.066,
+        2.747,
+        2.533,
+        213.589,
+        4.586,
+        1.251,
+        1.245,
+        1.37
+      ],
+      "norm": [
+        58.24448301512521,
+        1.0189414962501242,
+        12.669421487603305,
+        92.6017611141703,
+        19.04361711068157,
+        1.404853128991066,
+        17.910447761194025,
+        17.191977077363898
+      ],
+      "score": 29.67205215686478
+    },
+    {
+      "country": "Japan",
+      "iso": "JPN",
+      "year": 2025,
+      "raw": [
+        1.16,
+        3.192,
+        2.533,
+        204.775,
+        4.863,
+        1.259,
+        1.221,
+        1.455
+      ],
+      "norm": [
+        52.819241259608226,
+        1.6522221747854675,
+        12.669421487603305,
+        88.3066697204341,
+        16.715690394150766,
+        1.0642826734780813,
+        19.145651055069475,
+        14.147564469914043
+      ],
+      "score": 27.84419511491964
+    },
+    {
+      "country": "South Korea",
+      "iso": "KOR",
+      "year": 2020,
+      "raw": [
+        -0.7,
+        0.537,
+        3.955,
+        45.915,
+        4.371,
+        0.841,
+        0.941,
+        0.759
+      ],
+      "norm": [
+        62.04314406149268,
+        2.0378829925002493,
+        24.421487603305785,
+        10.893665544244707,
+        20.850491637952768,
+        18.859088974031504,
+        33.556356150283065,
+        39.0759312320917
+      ],
+      "score": 25.865493898203706
+    },
+    {
+      "country": "South Korea",
+      "iso": "KOR",
+      "year": 2021,
+      "raw": [
+        4.697,
+        2.498,
+        3.675,
+        47.949,
+        4.315,
+        0.878,
+        1.021,
+        0.764
+      ],
+      "norm": [
+        35.27894867344409,
+        0.6645889368000116,
+        22.107438016528924,
+        11.88484048126075,
+        21.321119421800148,
+        17.28395061728395,
+        29.4390118373649,
+        38.89684813753582
+      ],
+      "score": 20.9432910476413
+    },
+    {
+      "country": "South Korea",
+      "iso": "KOR",
+      "year": 2022,
+      "raw": [
+        2.909,
+        5.09,
+        2.883,
+        49.704,
+        1.289,
+        0.836,
+        1.05,
+        0.823
+      ],
+      "norm": [
+        44.14579717332012,
+        4.353271001437334,
+        15.561983471074381,
+        12.740057794172829,
+        46.7518278846962,
+        19.07194550872712,
+        27.946474523932057,
+        36.78366762177651
+      ],
+      "score": 24.751056071796526
+    },
+    {
+      "country": "South Korea",
+      "iso": "KOR",
+      "year": 2023,
+      "raw": [
+        1.482,
+        3.597,
+        2.708,
+        50.562,
+        1.764,
+        0.924,
+        0.953,
+        0.903
+      ],
+      "norm": [
+        51.222415075626095,
+        2.2285787473850487,
+        14.115702479338847,
+        13.158164036040954,
+        42.759895789562144,
+        15.32567049808429,
+        32.93875450334534,
+        33.91833810888253
+      ],
+      "score": 24.66349334168335
+    },
+    {
+      "country": "South Korea",
+      "iso": "KOR",
+      "year": 2024,
+      "raw": [
+        2.193,
+        2.322,
+        2.8,
+        49.558,
+        5.316,
+        0.736,
+        0.961,
+        0.875
+      ],
+      "norm": [
+        47.69650384329284,
+        0.4141228706826623,
+        14.876033057851238,
+        12.668911510591538,
+        12.9086477855282,
+        23.32907620263942,
+        32.527020072053524,
+        34.92120343839542
+      ],
+      "score": 22.139582599463804
+    },
+    {
+      "country": "South Korea",
+      "iso": "KOR",
+      "year": 2025,
+      "raw": [
+        1.139,
+        2.123,
+        2.792,
+        52.417,
+        6.539,
+        0.917,
+        1.003,
+        0.924
+      ],
+      "norm": [
+        52.92338209769403,
+        0.13092544365225078,
+        14.8099173553719,
+        14.062111680173093,
+        2.6304731490041227,
+        15.62366964665815,
+        30.365414307771495,
+        33.166189111747855
+      ],
+      "score": 20.508212722616165
+    },
+    {
+      "country": "United States",
+      "iso": "USA",
+      "year": 2020,
+      "raw": [
+        -2.081,
+        1.253,
+        8.1,
+        132.617,
+        -2.758,
+        -0.128,
+        1.26,
+        1.125
+      ],
+      "norm": [
+        68.8916439375155,
+        1.0189414962501246,
+        58.67768595041321,
+        53.14383731866226,
+        80.76308933523825,
+        60.11068539804171,
+        17.13844570252187,
+        25.967048710601727
+      ],
+      "score": 45.729393192447944
+    },
+    {
+      "country": "United States",
+      "iso": "USA",
+      "year": 2021,
+      "raw": [
+        6.268,
+        4.681,
+        5.35,
+        124.988,
+        -3.601,
+        -0.114,
+        1.466,
+        1.126
+      ],
+      "norm": [
+        27.48822216712125,
+        3.7712220182441762,
+        35.950413223140494,
+        49.42620034988378,
+        87.84771829565508,
+        59.514687100893994,
+        6.5362840967575915,
+        25.931232091690553
+      ],
+      "score": 36.65661451614586
+    },
+    {
+      "country": "United States",
+      "iso": "USA",
+      "year": 2022,
+      "raw": [
+        2.43,
+        7.991,
+        3.65,
+        119.175,
+        -3.731,
+        -0.153,
+        1.462,
+        1.202
+      ],
+      "norm": [
+        46.521200099181755,
+        8.48169178442841,
+        21.90082644628099,
+        46.59350619606162,
+        88.94024707958651,
+        61.1749680715198,
+        6.742151312403499,
+        23.20916905444127
+      ],
+      "score": 38.494944311949965
+    },
+    {
+      "country": "United States",
+      "iso": "USA",
+      "year": 2023,
+      "raw": [
+        2.919,
+        4.127,
+        3.625,
+        120.048,
+        -3.347,
+        -0.145,
+        1.416,
+        1.19
+      ],
+      "norm": [
+        44.09620629804116,
+        2.9828231510338843,
+        21.694214876033058,
+        47.01892198761276,
+        85.71308513320446,
+        60.83439761600681,
+        9.109624292331448,
+        23.638968481375365
+      ],
+      "score": 37.255441636198626
+    },
+    {
+      "country": "United States",
+      "iso": "USA",
+      "year": 2024,
+      "raw": [
+        2.952,
+        2.952,
+        4.025,
+        122.334,
+        -4.08,
+        -0.113,
+        1.325,
+        1.079
+      ],
+      "norm": [
+        43.93255640962063,
+        1.3106775391709002,
+        25.000000000000007,
+        48.13289735930336,
+        91.87326666106395,
+        59.47211579395487,
+        13.793103448275861,
+        27.614613180515768
+      ],
+      "score": 38.75533539429303
+    },
+    {
+      "country": "United States",
+      "iso": "USA",
+      "year": 2025,
+      "raw": [
+        2.344,
+        2.73,
+        4.279,
+        124.377,
+        -3.814,
+        -0.302,
+        1.006,
+        0.865
+      ],
+      "norm": [
+        46.94768162658071,
+        0.9947487512274259,
+        27.09917355371901,
+        49.1284580261292,
+        89.6377846877889,
+        67.51809280544913,
+        30.211013896037052,
+        35.279369627507165
+      ],
+      "score": 42.91108135791318
+    },
+    {
+      "country": "Vietnam",
+      "iso": "VNM",
+      "year": 2020,
+      "raw": [
+        2.865,
+        3.221,
+        2.48,
+        41.319,
+        4.349,
+        0.102,
+        -0.228,
+        -0.313
+      ],
+      "norm": [
+        44.36399702454749,
+        1.693492151588894,
+        12.231404958677686,
+        8.65401952137069,
+        21.03538112446424,
+        50.31928480204342,
+        93.72104992279979,
+        77.47134670487107
+      ],
+      "score": 36.20053729601385
+    },
+    {
+      "country": "Vietnam",
+      "iso": "VNM",
+      "year": 2021,
+      "raw": [
+        2.554,
+        1.835,
+        3.2,
+        39.237,
+        -2.202,
+        0.107,
+        -0.35,
+        -0.311
+      ],
+      "norm": [
+        45.90627324572279,
+        0.1906957548847997,
+        18.181818181818183,
+        7.639454025369012,
+        76.09042776703924,
+        50.1064282673478,
+        100.0,
+        77.39971346704871
+      ],
+      "score": 42.74362363558927
+    },
+    {
+      "country": "Vietnam",
+      "iso": "VNM",
+      "year": 2022,
+      "raw": [
+        8.538,
+        3.157,
+        2.32,
+        34.923,
+        0.341,
+        0.098,
+        -0.347,
+        -0.248
+      ],
+      "norm": [
+        16.2310934787999,
+        1.6024135820916763,
+        10.909090909090908,
+        5.537227536535568,
+        54.71888393982687,
+        50.489570029799914,
+        99.84559958826557,
+        75.1432664756447
+      ],
+      "score": 35.140729785366865
+    },
+    {
+      "country": "Vietnam",
+      "iso": "VNM",
+      "year": 2023,
+      "raw": [
+        5.065,
+        3.253,
+        2.3,
+        34.277,
+        6.372,
+        0.101,
+        -0.318,
+        -0.315
+      ],
+      "norm": [
+        33.45400446317878,
+        1.7390314363375032,
+        10.74380165289256,
+        5.222429596853971,
+        4.033952432977564,
+        50.361856108982536,
+        98.35306227483274,
+        77.5429799426934
+      ],
+      "score": 32.683977871142545
+    },
+    {
+      "country": "Vietnam",
+      "iso": "VNM",
+      "year": 2024,
+      "raw": [
+        6.952,
+        3.621,
+        2.2,
+        31.166,
+        6.613,
+        0.019,
+        -0.314,
+        -0.263
+      ],
+      "norm": [
+        24.09620629804116,
+        2.2627332109465055,
+        9.917355371900829,
+        3.7064289925978633,
+        2.008572148920076,
+        53.852703277990635,
+        98.14719505918681,
+        75.68051575931233
+      ],
+      "score": 31.163074600868427
+    },
+    {
+      "country": "Vietnam",
+      "iso": "VNM",
+      "year": 2025,
+      "raw": [
+        8.019,
+        3.31,
+        2.2,
+        30.483,
+        6.707,
+        0.117,
+        -0.14,
+        -0.106
+      ],
+      "norm": [
+        18.804859905777338,
+        1.8201482872959627,
+        9.917355371900829,
+        3.373600830364845,
+        1.2185897974619755,
+        49.68071519795657,
+        89.19197117858981,
+        70.0573065902579
+      ],
+      "score": 28.090420927030262
+    },
+    {
+      "country": "India",
+      "iso": "IND",
+      "year": 2020,
+      "raw": [
+        -5.778,
+        6.154,
+        8.662,
+        90.395,
+        0.918,
+        -0.724,
+        -0.165,
+        -0.257
+      ],
+      "norm": [
+        87.22539052814282,
+        5.867452219328579,
+        63.32231404958678,
+        32.56891687092797,
+        49.869736952685095,
+        85.48318433375904,
+        90.47864127637673,
+        75.46561604584528
+      ],
+      "score": 59.58537242527315
+    },
+    {
+      "country": "India",
+      "iso": "IND",
+      "year": 2021,
+      "raw": [
+        9.69,
+        5.512,
+        7.365,
+        85.536,
+        -1.252,
+        -0.616,
+        -0.188,
+        -0.303
+      ],
+      "norm": [
+        10.518224646665015,
+        4.953820319059614,
+        52.603305785123965,
+        30.20111007694519,
+        68.10656357677117,
+        80.88548318433375,
+        91.66237776634071,
+        77.11318051575931
+      ],
+      "score": 47.93233849845005
+    },
+    {
+      "country": "India",
+      "iso": "IND",
+      "year": 2022,
+      "raw": [
+        7.609,
+        6.634,
+        5.3,
+        84.406,
+        -2.056,
+        -0.766,
+        -0.092,
+        -0.327
+      ],
+      "norm": [
+        20.838085792214233,
+        6.5505414905577135,
+        35.53719008264463,
+        29.650457334158503,
+        74.86343390200858,
+        87.2711792252022,
+        86.72156459083891,
+        77.9727793696275
+      ],
+      "score": 49.15603637083186
+    },
+    {
+      "country": "India",
+      "iso": "IND",
+      "year": 2023,
+      "raw": [
+        7.325,
+        5.37,
+        4.939,
+        84.749,
+        -0.741,
+        -0.821,
+        -0.13,
+        -0.335
+      ],
+      "norm": [
+        22.246466650136373,
+        4.751739742987662,
+        32.553719008264466,
+        29.817602370243307,
+        63.81208504916379,
+        89.61260110685397,
+        88.67730313947503,
+        78.2593123209169
+      ],
+      "score": 48.29450343231522
+    },
+    {
+      "country": "India",
+      "iso": "IND",
+      "year": 2024,
+      "raw": [
+        7.194,
+        4.639,
+        5.032,
+        84.805,
+        -0.61,
+        -0.706,
+        -0.09,
+        -0.298
+      ],
+      "norm": [
+        22.896107116290604,
+        3.7114517070116273,
+        33.32231404958678,
+        29.84489135572655,
+        62.711152197663665,
+        84.71690080885482,
+        86.61863098301595,
+        76.93409742120345
+      ],
+      "score": 47.13402211332952
+    },
+    {
+      "country": "India",
+      "iso": "IND",
+      "year": 2025,
+      "raw": [
+        7.819,
+        2.049,
+        5.032,
+        84.261,
+        -0.701,
+        -0.608,
+        -0.17,
+        -0.279
+      ],
+      "norm": [
+        19.796677411356313,
+        0.025615847671092224,
+        33.32231404958678,
+        29.57979835388941,
+        63.47592234641566,
+        80.54491272882076,
+        90.73597529593411,
+        76.25358166189112
+      ],
+      "score": 45.8708299866434
+    },
+    {
+      "country": "Mexico",
+      "iso": "MEX",
+      "year": 2020,
+      "raw": [
+        -8.354,
+        3.397,
+        4.408,
+        58.456,
+        2.397,
+        -0.792,
+        -0.031,
+        -0.857
+      ],
+      "norm": [
+        100.0,
+        1.9439582177062427,
+        28.16528925619835,
+        17.004936382552593,
+        37.44012101857299,
+        88.37803320561942,
+        83.5820895522388,
+        96.95558739255014
+      ],
+      "score": 55.71334789283777
+    },
+    {
+      "country": "Mexico",
+      "iso": "MEX",
+      "year": 2021,
+      "raw": [
+        6.048,
+        5.691,
+        4.136,
+        56.695,
+        -0.341,
+        -0.761,
+        -0.109,
+        -0.875
+      ],
+      "norm": [
+        28.579221423258122,
+        5.208555693122145,
+        25.91735537190083,
+        16.146795249767315,
+        60.45045802168249,
+        87.05832269050659,
+        87.59650025733401,
+        97.6002865329513
+      ],
+      "score": 47.70539427688499
+    },
+    {
+      "country": "Mexico",
+      "iso": "MEX",
+      "year": 2022,
+      "raw": [
+        3.71,
+        7.896,
+        3.271,
+        53.803,
+        -1.023,
+        -0.597,
+        -0.075,
+        -0.879
+      ],
+      "norm": [
+        40.17356806347632,
+        8.34649703283098,
+        18.768595041322314,
+        14.73751407088314,
+        66.1820321035381,
+        80.07662835249042,
+        85.84662892434379,
+        97.743553008596
+      ],
+      "score": 48.35421203573215
+    },
+    {
+      "country": "Mexico",
+      "iso": "MEX",
+      "year": 2023,
+      "raw": [
+        3.123,
+        5.526,
+        2.796,
+        52.745,
+        -0.57,
+        -0.627,
+        -0.147,
+        -0.921
+      ],
+      "norm": [
+        43.084552442350606,
+        4.9737437561371305,
+        14.84297520661157,
+        14.22194716657489,
+        62.374989494915546,
+        81.3537675606641,
+        89.55223880597015,
+        99.24785100286533
+      ],
+      "score": 48.14690708989527
+    },
+    {
+      "country": "Mexico",
+      "iso": "MEX",
+      "year": 2024,
+      "raw": [
+        1.46,
+        4.723,
+        2.67,
+        59.001,
+        -0.915,
+        -0.58,
+        -0.158,
+        -0.925
+      ],
+      "norm": [
+        51.33151500123977,
+        3.8309923294767256,
+        13.801652892561982,
+        17.270516687701928,
+        65.27439280611816,
+        79.35291613452532,
+        90.11837364899638,
+        99.39111747851005
+      ],
+      "score": 49.626444705560225
+    },
+    {
+      "country": "Mexico",
+      "iso": "MEX",
+      "year": 2025,
+      "raw": [
+        0.497,
+        3.823,
+        2.646,
+        61.67,
+        -0.51,
+        -0.608,
+        -0.234,
+        -0.942
+      ],
+      "norm": [
+        56.107116290602534,
+        2.5501999459220994,
+        13.603305785123968,
+        18.571129227965365,
+        61.87074544079334,
+        80.54491272882076,
+        94.02985074626865,
+        100.0
+      ],
+      "score": 50.61639392621521
+    },
+    {
+      "country": "Indonesia",
+      "iso": "IDN",
+      "year": 2020,
+      "raw": [
+        -2.066,
+        2.031,
+        7.07,
+        39.747,
+        -0.419,
+        -0.541,
+        0.194,
+        -0.349
+      ],
+      "norm": [
+        68.81725762459708,
+        0.0,
+        50.165289256198356,
+        7.887978714591324,
+        61.10597529204135,
+        77.69263516389954,
+        72.00205867215645,
+        78.76074498567334
+      ],
+      "score": 49.36308754607014
+    },
+    {
+      "country": "Indonesia",
+      "iso": "IDN",
+      "year": 2021,
+      "raw": [
+        3.703,
+        1.561,
+        6.49,
+        41.14,
+        0.296,
+        -0.638,
+        0.315,
+        -0.419
+      ],
+      "norm": [
+        40.20828167617159,
+        0.5806258805447636,
+        45.37190082644628,
+        8.56679222848678,
+        55.09706698041852,
+        81.82205193699447,
+        65.77457539886773,
+        81.26790830945559
+      ],
+      "score": 44.427807909848454
+    },
+    {
+      "country": "Indonesia",
+      "iso": "IDN",
+      "year": 2022,
+      "raw": [
+        5.307,
+        4.139,
+        5.86,
+        40.141,
+        1.002,
+        -0.761,
+        0.247,
+        -0.375
+      ],
+      "norm": [
+        32.25390528142822,
+        2.9999003828146127,
+        40.16528925619835,
+        8.079976219598365,
+        49.16379527691403,
+        87.05832269050659,
+        69.27431806484817,
+        79.6919770773639
+      ],
+      "score": 43.38835365368462
+    },
+    {
+      "country": "Indonesia",
+      "iso": "IDN",
+      "year": 2023,
+      "raw": [
+        5.049,
+        3.713,
+        5.32,
+        39.601,
+        -0.149,
+        -0.583,
+        0.307,
+        -0.447
+      ],
+      "norm": [
+        33.5333498636251,
+        2.3936586545987564,
+        35.70247933884298,
+        7.8168324310100346,
+        58.836877048491466,
+        79.48063005534269,
+        66.18630983015954,
+        82.27077363896849
+      ],
+      "score": 42.78331463633273
+    },
+    {
+      "country": "Indonesia",
+      "iso": "IDN",
+      "year": 2024,
+      "raw": [
+        5.033,
+        2.3,
+        4.91,
+        40.165,
+        -0.615,
+        -0.612,
+        0.091,
+        -0.555
+      ],
+      "norm": [
+        33.61269526407141,
+        0.3828146124179933,
+        32.31404958677686,
+        8.09167149909118,
+        62.75317253550718,
+        80.71519795657726,
+        77.30313947503859,
+        86.13896848137537
+      ],
+      "score": 44.27128990769348
+    },
+    {
+      "country": "Indonesia",
+      "iso": "IDN",
+      "year": 2025,
+      "raw": [
+        5.108,
+        1.913,
+        4.85,
+        40.88,
+        -0.087,
+        -0.739,
+        0.106,
+        -0.514
+      ],
+      "norm": [
+        33.240763699479295,
+        0.07969374831006537,
+        31.818181818181817,
+        8.44009336731462,
+        58.31582485923187,
+        86.1217539378459,
+        76.53113741636643,
+        84.67048710601719
+      ],
+      "score": 44.31590883292222
+    },
+    {
+      "country": "Malaysia",
+      "iso": "MYS",
+      "year": 2020,
+      "raw": [
+        -5.457,
+        -1.139,
+        4.525,
+        67.693,
+        4.166,
+        0.113,
+        0.659,
+        0.42
+      ],
+      "norm": [
+        85.63352343168857,
+        4.4230030312086415,
+        29.13223140495868,
+        21.506157077349656,
+        22.573325489536934,
+        49.85100042571307,
+        48.069994853319606,
+        51.217765042979956
+      ],
+      "score": 39.311384273973516
+    },
+    {
+      "country": "Malaysia",
+      "iso": "MYS",
+      "year": 2021,
+      "raw": [
+        3.315,
+        2.477,
+        4.65,
+        69.162,
+        3.886,
+        0.161,
+        0.762,
+        0.302
+      ],
+      "norm": [
+        42.1324076369948,
+        0.6347037811837365,
+        30.165289256198353,
+        22.22200564297236,
+        24.926464408773846,
+        47.807577692635164,
+        42.76891405043746,
+        55.44412607449857
+      ],
+      "score": 32.249983592058726
+    },
+    {
+      "country": "Malaysia",
+      "iso": "MYS",
+      "year": 2022,
+      "raw": [
+        9.032,
+        3.379,
+        3.825,
+        65.464,
+        3.188,
+        0.22,
+        0.679,
+        0.371
+      ],
+      "norm": [
+        13.781304240019837,
+        1.9183423700351507,
+        23.347107438016533,
+        20.41995799445449,
+        30.792503571728712,
+        45.29587058322691,
+        47.04065877509006,
+        52.97277936962751
+      ],
+      "score": 27.627626193606737
+    },
+    {
+      "country": "Malaysia",
+      "iso": "MYS",
+      "year": 2023,
+      "raw": [
+        3.579,
+        2.489,
+        3.425,
+        69.662,
+        1.098,
+        0.259,
+        0.601,
+        0.39
+      ],
+      "norm": [
+        40.82320852963054,
+        0.6517810129644648,
+        20.041322314049587,
+        22.465657299072667,
+        48.35700479031851,
+        43.6355896126011,
+        51.05506948018528,
+        52.292263610315196
+      ],
+      "score": 33.31100148762718
+    },
+    {
+      "country": "Malaysia",
+      "iso": "MYS",
+      "year": 2024,
+      "raw": [
+        5.163,
+        1.834,
+        3.2,
+        69.806,
+        1.415,
+        0.365,
+        0.635,
+        0.467
+      ],
+      "norm": [
+        32.96801388544508,
+        0.19211885753319358,
+        18.181818181818183,
+        22.53582897602955,
+        45.69291537103958,
+        39.123031077054065,
+        49.30519814719506,
+        49.534383954154734
+      ],
+      "score": 30.49428048483004
+    },
+    {
+      "country": "Malaysia",
+      "iso": "MYS",
+      "year": 2025,
+      "raw": [
+        5.151,
+        1.381,
+        3.0,
+        70.5,
+        1.62,
+        0.34,
+        0.684,
+        0.564
+      ],
+      "norm": [
+        33.02752293577982,
+        0.8367843572556887,
+        16.528925619834713,
+        22.874017474696775,
+        43.97008151945542,
+        40.187313750532134,
+        46.783324755532675,
+        46.060171919770774
+      ],
+      "score": 29.873096159199022
+    },
+    {
+      "country": "Thailand",
+      "iso": "THA",
+      "year": 2020,
+      "raw": [
+        -6.093,
+        -0.846,
+        1.7,
+        49.434,
+        4.144,
+        -0.743,
+        0.097,
+        -0.385
+      ],
+      "norm": [
+        88.78750309942971,
+        4.006033955229191,
+        5.785123966942148,
+        12.608485899878662,
+        22.758214976048407,
+        86.29203916560239,
+        76.99433865156973,
+        80.05014326647566
+      ],
+      "score": 47.31289140412459
+    },
+    {
+      "country": "Thailand",
+      "iso": "THA",
+      "year": 2021,
+      "raw": [
+        1.554,
+        1.231,
+        1.9,
+        58.367,
+        -2.142,
+        -0.718,
+        0.126,
+        -0.392
+      ],
+      "norm": [
+        50.86536077361765,
+        1.050249754514793,
+        7.438016528925619,
+        16.96156638776674,
+        75.58618371291705,
+        85.2277564921243,
+        75.50180133813691,
+        80.30085959885386
+      ],
+      "score": 46.998426129086866
+    },
+    {
+      "country": "Thailand",
+      "iso": "THA",
+      "year": 2022,
+      "raw": [
+        2.688,
+        6.076,
+        1.3,
+        60.548,
+        -3.429,
+        -0.588,
+        0.146,
+        -0.407
+      ],
+      "norm": [
+        45.241755516984874,
+        5.756450212753847,
+        2.4793388429752072,
+        18.024374911676276,
+        86.40221867383814,
+        79.6934865900383,
+        74.47246525990737,
+        80.8381088825215
+      ],
+      "score": 46.72662325064222
+    },
+    {
+      "country": "Thailand",
+      "iso": "THA",
+      "year": 2023,
+      "raw": [
+        2.242,
+        1.229,
+        1.0,
+        62.236,
+        1.64,
+        -0.501,
+        0.123,
+        -0.43
+      ],
+      "norm": [
+        47.45350855442598,
+        1.053095959811581,
+        0.0,
+        18.846942902670914,
+        43.80200016808135,
+        75.98978288633461,
+        75.65620174987133,
+        81.66189111747852
+      ],
+      "score": 41.613508849029586
+    },
+    {
+      "country": "Thailand",
+      "iso": "THA",
+      "year": 2024,
+      "raw": [
+        2.945,
+        0.398,
+        1.0,
+        62.913,
+        2.195,
+        -0.578,
+        0.11,
+        -0.528
+      ],
+      "norm": [
+        43.967270022315894,
+        2.2356942606270187,
+        0.0,
+        19.17684724503072,
+        39.13774266745104,
+        79.26777352064708,
+        76.32527020072052,
+        85.17191977077366
+      ],
+      "score": 41.76063102118763
+    },
+    {
+      "country": "Thailand",
+      "iso": "THA",
+      "year": 2025,
+      "raw": [
+        2.408,
+        -0.134,
+        1.0,
+        64.685,
+        3.021,
+        -0.56,
+        0.124,
+        -0.495
+      ],
+      "norm": [
+        46.63030002479544,
+        2.9927848695726422,
+        0.0,
+        20.04034871425021,
+        32.19598285570216,
+        78.50148999574287,
+        75.60473494595985,
+        83.98997134670488
+      ],
+      "score": 41.40380745549086
+    },
+    {
+      "country": "Poland",
+      "iso": "POL",
+      "year": 2020,
+      "raw": [
+        -2.123,
+        3.4,
+        3.163,
+        56.585,
+        2.417,
+        0.549,
+        0.749,
+        0.734
+      ],
+      "norm": [
+        69.09992561368709,
+        1.9482275256514252,
+        17.87603305785124,
+        16.09319188542525,
+        37.272039667198925,
+        31.28991060025543,
+        43.43798250128666,
+        39.97134670487107
+      ],
+      "score": 31.62042853687367
+    },
+    {
+      "country": "Poland",
+      "iso": "POL",
+      "year": 2021,
+      "raw": [
+        6.967,
+        5.1,
+        3.373,
+        53.014,
+        -1.297,
+        0.553,
+        0.739,
+        0.698
+      ],
+      "norm": [
+        24.02181998512274,
+        4.367502027921274,
+        19.611570247933887,
+        14.353031757556858,
+        68.4847466173628,
+        31.119625372498934,
+        43.952650540401436,
+        41.260744985673355
+      ],
+      "score": 28.410268110602118
+    },
+    {
+      "country": "Poland",
+      "iso": "POL",
+      "year": 2022,
+      "raw": [
+        5.294,
+        14.4,
+        2.874,
+        48.787,
+        -2.288,
+        0.528,
+        0.742,
+        0.677
+      ],
+      "norm": [
+        32.31837341929085,
+        17.602356657985744,
+        15.487603305785125,
+        12.293200656884865,
+        76.81317757794773,
+        32.18390804597701,
+        43.79825012866701,
+        42.01289398280802
+      ],
+      "score": 31.97086831654156
+    },
+    {
+      "country": "Poland",
+      "iso": "POL",
+      "year": 2023,
+      "raw": [
+        0.266,
+        11.4,
+        2.82,
+        49.521,
+        1.523,
+        0.504,
+        0.694,
+        0.744
+      ],
+      "norm": [
+        57.25266550954624,
+        13.333048712803656,
+        15.041322314049586,
+        12.650881288040116,
+        44.785276073619634,
+        33.205619412515965,
+        46.26865671641791,
+        39.61318051575932
+      ],
+      "score": 32.03717580042054
+    },
+    {
+      "country": "Poland",
+      "iso": "POL",
+      "year": 2024,
+      "raw": [
+        3.21,
+        3.6,
+        2.884,
+        54.847,
+        0.306,
+        0.674,
+        0.683,
+        0.794
+      ],
+      "norm": [
+        42.65311182742375,
+        2.2328480553302312,
+        15.570247933884296,
+        15.246258728820584,
+        55.01302630473148,
+        25.968497232865044,
+        46.834791559444156,
+        37.82234957020057
+      ],
+      "score": 28.43914891349199
+    },
+    {
+      "country": "Poland",
+      "iso": "POL",
+      "year": 2025,
+      "raw": [
+        3.657,
+        3.6,
+        3.135,
+        59.682,
+        -0.955,
+        0.694,
+        0.789,
+        0.848
+      ],
+      "norm": [
+        40.43639970245475,
+        2.2328480553302312,
+        17.644628099173552,
+        17.602370243310546,
+        65.61055550886628,
+        25.11707109408259,
+        41.37931034482758,
+        35.88825214899715
+      ],
+      "score": 28.860577974463173
+    },
+    {
+      "country": "Turkey",
+      "iso": "TUR",
+      "year": 2020,
+      "raw": [
+        1.803,
+        12.272,
+        13.1,
+        38.297,
+        -4.248,
+        -1.065,
+        -0.105,
+        -0.328
+      ],
+      "norm": [
+        49.63054797917183,
+        14.573994222203249,
+        100.0,
+        7.181388911900434,
+        93.28515001260611,
+        100.0,
+        87.3906330416881,
+        78.00859598853869
+      ],
+      "score": 61.57632757127462
+    },
+    {
+      "country": "Turkey",
+      "iso": "TUR",
+      "year": 2021,
+      "raw": [
+        11.811,
+        19.608,
+        12.0,
+        38.91,
+        -0.854,
+        -0.985,
+        -0.068,
+        -0.403
+      ],
+      "norm": [
+        0.0,
+        25.013875250821847,
+        90.90909090909092,
+        7.48010584227941,
+        64.76174468442726,
+        96.59429544487016,
+        85.48636129696345,
+        80.6948424068768
+      ],
+      "score": 51.548445410431555
+    },
+    {
+      "country": "Turkey",
+      "iso": "TUR",
+      "year": 2022,
+      "raw": [
+        5.441,
+        72.3,
+        10.4,
+        29.433,
+        -5.047,
+        -0.95,
+        -0.178,
+        -0.436
+      ],
+      "norm": [
+        31.589387552690308,
+        100.0,
+        77.68595041322315,
+        2.8619323525542013,
+        100.0,
+        95.10429970200084,
+        91.14770972722593,
+        81.87679083094557
+      ],
+      "score": 69.50438803822627
+    },
+    {
+      "country": "Turkey",
+      "iso": "TUR",
+      "year": 2023,
+      "raw": [
+        5.045,
+        53.858,
+        9.4,
+        28.251,
+        -3.626,
+        -0.897,
+        -0.167,
+        -0.427
+      ],
+      "norm": [
+        33.55318621373667,
+        73.75514095831733,
+        69.42148760330579,
+        2.285939837533077,
+        88.05781998487267,
+        92.84802043422732,
+        90.58157488419968,
+        81.554441260745
+      ],
+      "score": 63.32787548988448
+    },
+    {
+      "country": "Turkey",
+      "iso": "TUR",
+      "year": 2024,
+      "raw": [
+        3.476,
+        58.505,
+        8.7,
+        23.56,
+        -0.998,
+        -0.886,
+        -0.165,
+        -0.556
+      ],
+      "norm": [
+        41.333994545003726,
+        80.36829896540439,
+        63.63636363636363,
+        0.0,
+        65.97193041432054,
+        92.37973605789696,
+        90.47864127637673,
+        86.17478510028654
+      ],
+      "score": 62.738476477980505
+    },
+    {
+      "country": "Turkey",
+      "iso": "TUR",
+      "year": 2025,
+      "raw": [
+        3.738,
+        34.883,
+        8.3,
+        23.665,
+        -1.88,
+        -0.881,
+        -0.172,
+        -0.528
+      ],
+      "norm": [
+        40.03471361269526,
+        46.75176820504064,
+        60.330578512396706,
+        0.05116684778106458,
+        73.3843180099168,
+        92.16687952320135,
+        90.83890890375706,
+        85.17191977077366
+      ],
+      "score": 57.82325174799217
+    }
+  ],
+  "risk_vars": [
+    "Real GDP growth",
+    "Inflation",
+    "Unemployment",
+    "Government debt",
+    "Current account balance",
+    "Political stability",
+    "Regulatory quality",
+    "Control of corruption"
+  ],
+  "risk_weights": [
+    {
+      "var": "Real GDP growth",
+      "category": "Economic",
+      "weight": 0.15,
+      "direction": "Inverse",
+      "source": "IMF WEO",
+      "unit": "Annual %"
+    },
+    {
+      "var": "Inflation",
+      "category": "Economic",
+      "weight": 0.15,
+      "direction": "Deviation from benchmark",
+      "source": "IMF WEO",
+      "unit": "Annual average %"
+    },
+    {
+      "var": "Unemployment",
+      "category": "Economic",
+      "weight": 0.1,
+      "direction": "Direct",
+      "source": "IMF WEO",
+      "unit": "% labor force"
+    },
+    {
+      "var": "Government debt",
+      "category": "Financial",
+      "weight": 0.15,
+      "direction": "Direct",
+      "source": "IMF WEO",
+      "unit": "% GDP"
+    },
+    {
+      "var": "Current account balance",
+      "category": "Financial",
+      "weight": 0.1,
+      "direction": "Inverse",
+      "source": "IMF WEO",
+      "unit": "% GDP"
+    },
+    {
+      "var": "Political stability",
+      "category": "Political",
+      "weight": 0.15,
+      "direction": "Inverse",
+      "source": "World Bank WGI",
+      "unit": "Estimate"
+    },
+    {
+      "var": "Regulatory quality",
+      "category": "Institutional",
+      "weight": 0.1,
+      "direction": "Inverse",
+      "source": "World Bank WGI",
+      "unit": "Estimate"
+    },
+    {
+      "var": "Control of corruption",
+      "category": "Institutional",
+      "weight": 0.1,
+      "direction": "Inverse",
+      "source": "World Bank WGI",
+      "unit": "Estimate"
+    }
+  ],
+  "risk_method_notes": [
+    "Weights are judgment-based proposals; test alternative weights through sensitivity analysis.",
+    "Direct indicators: higher values imply higher risk. Inverse indicators: higher values imply lower risk. Inflation risk is measured using absolute deviation from a common 2% benchmark, adopted as a simplified modeling assumption rather than a country-specific inflation target.",
+    "Use common normalization bounds across 2020\u20132025 for comparable historical scores. Do not treat missing data as zero.",
+    "Debt and current account measures are simplified risk proxies. Country risk alone does not establish manufacturing investment attractiveness.",
+    "Official sources: https://www.imf.org/en/Publications/WEO/weo-database | https://www.worldbank.org/en/publication/worldwide-governance-indicators"
+  ],
+  "risk_objective": "Develop a quantitative Country Risk Indicator for 13 countries in the context of supply chain diversification and China +1. Eight weighted IMF and World Bank indicators for 2020\u20132025 will produce relative risk scores from 0 to 100, with higher scores indicating greater risk. Results will support a balanced allocation of a hypothetical $300 million family office.",
+  "norm_bounds": [
+    {
+      "var": "Real GDP growth",
+      "kind": "inverse",
+      "min": -8.354,
+      "max": 11.811,
+      "formula": "(max - x) / (max - min) x 100, bounds across all 78 country-years"
+    },
+    {
+      "var": "Inflation",
+      "kind": "deviation",
+      "min": 0.03100000000000014,
+      "max": 70.3,
+      "formula": "(|x - 2| - min) / (max - min) x 100, bounds of |x - 2| across all 78 country-years"
+    },
+    {
+      "var": "Unemployment",
+      "kind": "direct",
+      "min": 1.0,
+      "max": 13.1,
+      "formula": "(x - min) / (max - min) x 100, bounds across all 78 country-years"
+    },
+    {
+      "var": "Government debt",
+      "kind": "direct",
+      "min": 23.56,
+      "max": 228.771,
+      "formula": "(x - min) / (max - min) x 100, bounds across all 78 country-years"
+    },
+    {
+      "var": "Current account balance",
+      "kind": "inverse",
+      "min": -5.047,
+      "max": 6.852,
+      "formula": "(max - x) / (max - min) x 100, bounds across all 78 country-years"
+    },
+    {
+      "var": "Political stability",
+      "kind": "inverse",
+      "min": -1.065,
+      "max": 1.284,
+      "formula": "(max - x) / (max - min) x 100, bounds across all 78 country-years"
+    },
+    {
+      "var": "Regulatory quality",
+      "kind": "inverse",
+      "min": -0.35,
+      "max": 1.593,
+      "formula": "(max - x) / (max - min) x 100, bounds across all 78 country-years"
+    },
+    {
+      "var": "Control of corruption",
+      "kind": "inverse",
+      "min": -0.942,
+      "max": 1.85,
+      "formula": "(max - x) / (max - min) x 100, bounds across all 78 country-years"
+    }
+  ],
+  "kmeans": {
+    "assignments": [
+      {
+        "country": "China",
+        "cluster": 2,
+        "score": 41.134209085557266
+      },
+      {
+        "country": "Germany",
+        "cluster": 1,
+        "score": 23.582122308480706
+      },
+      {
+        "country": "Japan",
+        "cluster": 1,
+        "score": 29.09423876148314
+      },
+      {
+        "country": "South Korea",
+        "cluster": 1,
+        "score": 22.43709622125444
+      },
+      {
+        "country": "United States",
+        "cluster": 1,
+        "score": 39.64061946280162
+      },
+      {
+        "country": "Vietnam",
+        "cluster": 2,
+        "score": 30.64582446634708
+      },
+      {
+        "country": "India",
+        "cluster": 2,
+        "score": 47.099785177429375
+      },
+      {
+        "country": "Mexico",
+        "cluster": 2,
+        "score": 49.46324857389023
+      },
+      {
+        "country": "Indonesia",
+        "cluster": 2,
+        "score": 43.79017112564947
+      },
+      {
+        "country": "Malaysia",
+        "cluster": 1,
+        "score": 31.226126043885415
+      },
+      {
+        "country": "Thailand",
+        "cluster": 2,
+        "score": 41.59264910856936
+      },
+      {
+        "country": "Poland",
+        "cluster": 1,
+        "score": 29.7789675627919
+      },
+      {
+        "country": "Turkey",
+        "cluster": 2,
+        "score": 61.296534571952385
+      }
+    ],
+    "summary": [
+      {
+        "cluster": 1,
+        "countries": 6,
+        "avg": 29.293195060116204,
+        "label": "Relatively Lower Risk"
+      },
+      {
+        "cluster": 2,
+        "countries": 7,
+        "avg": 45.00320315848502,
+        "label": "Relatively Higher Risk"
+      }
+    ],
+    "note": "K-Means clustering was performed using eight normalized risk indicators averaged across 2023\u20132025. Cluster configurations from K = 2 to K = 6 were evaluated. K = 2 was selected because it achieved the highest silhouette score of 0.3785. The score indicates modest cluster separation, so the results should be interpreted as exploratory country groupings rather than definitive risk classifications.",
+    "k_eval": [
+      {
+        "k": 2,
+        "silhouette": 0.3785,
+        "inertia": 28083.8599
+      },
+      {
+        "k": 3,
+        "silhouette": 0.3282,
+        "inertia": 21346.0254
+      },
+      {
+        "k": 4,
+        "silhouette": 0.2929,
+        "inertia": 15344.3064
+      },
+      {
+        "k": 5,
+        "silhouette": 0.2832,
+        "inertia": 11082.6432
+      },
+      {
+        "k": 6,
+        "silhouette": 0.2219,
+        "inertia": 7720.0431
+      }
+    ],
+    "profiles": {
+      "China": [
+        33.15976526985701,
+        2.5620591346587163,
+        34.2534435261708,
+        32.89589739341458,
+        36.54088578872174,
+        57.982120051085566,
+        87.40778864299193,
+        63.240210124164285
+      ],
+      "Germany": [
+        59.862798578394916,
+        2.2214632341430787,
+        19.950413223140497,
+        18.713746664002745,
+        13.491329803624955,
+        41.3651199091812,
+        14.359238291302105,
+        4.775549188156643
+      ],
+      "India": [
+        21.646417059261097,
+        2.829602432556794,
+        33.066115702479344,
+        29.74743069328642,
+        63.33305319774771,
+        84.95813821484319,
+        88.67730313947503,
+        77.1489971346705
+      ],
+      "Indonesia": [
+        33.4622696090586,
+        0.952055671775605,
+        33.27823691460055,
+        8.116199099138612,
+        59.96862481441017,
+        82.10586064992195,
+        73.34019557385486,
+        84.36007640878701
+      ],
+      "Japan": [
+        55.06405488056864,
+        1.4710137708899609,
+        12.763085399449034,
+        92.22410104721483,
+        21.05499061545788,
+        0.8230452674897157,
+        16.537999656887973,
+        16.212989493791788
+      ],
+      "Malaysia": [
+        35.60624845028514,
+        0.5602280759177823,
+        18.25068870523416,
+        22.625167916599665,
+        46.00666722693784,
+        40.9819781467291,
+        49.04786412763767,
+        49.2956064947469
+      ],
+      "Mexico": [
+        50.1743945780643,
+        3.784978677178652,
+        14.082644628099175,
+        16.687864360747394,
+        63.17337591394235,
+        80.41719880800339,
+        91.23348773374505,
+        99.54632282712514
+      ],
+      "Poland": [
+        46.78072567980825,
+        5.932914941154706,
+        16.085399449035812,
+        15.166503420057083,
+        55.1362859624058,
+        28.0970625798212,
+        44.82758620689655,
+        37.77459407831901
+      ],
+      "South Korea": [
+        50.61410033887099,
+        0.924542353906654,
+        14.600550964187327,
+        13.29639574226853,
+        19.433005574698154,
+        18.092805449127287,
+        31.943729627723457,
+        34.00191021967527
+      ],
+      "Thailand": [
+        46.01702620051244,
+        2.093858363337081,
+        0.0,
+        19.35471295398395,
+        38.37857523041152,
+        77.91968213424151,
+        75.86206896551722,
+        83.60792741165234
+      ],
+      "Turkey": [
+        38.30729812381188,
+        66.95840270958745,
+        64.46280991735539,
+        0.7790355617713806,
+        75.80468946970333,
+        92.46487867177522,
+        90.63304168811116,
+        84.30038204393507
+      ],
+      "United States": [
+        44.99214811141417,
+        1.7627498138107367,
+        24.59779614325069,
+        48.09342579101511,
+        89.07471216068576,
+        62.60820207180361,
+        17.704580545548122,
+        28.8443170964661
+      ],
+      "Vietnam": [
+        25.451690222332427,
+        1.9406376448599907,
+        10.19283746556474,
+        4.10081980660556,
+        2.4203714597865384,
+        51.29842486164325,
+        95.23074283753645,
+        74.42693409742121
+      ]
+    },
+    "centroids": {
+      "1": [
+        48.82001267322369,
+        2.1454853649704866,
+        17.707988980716255,
+        35.01989009685966,
+        40.69949855730173,
+        31.99470223735869,
+        29.070166409332643,
+        28.484161095192622
+      ],
+      "2": [
+        35.45983729469968,
+        11.58879923342204,
+        27.048012593467142,
+        15.954565695563986,
+        48.51708226781763,
+        75.30661477021629,
+        86.05494694017595,
+        80.9472642925365
+      ]
+    }
+  },
+  "risk_sensitivity": {
+    "rows": [
+      {
+        "country": "China",
+        "base_rank": 8,
+        "equal_rank": 9,
+        "gov_rank": 8,
+        "equal_score": 43.50527124138308,
+        "gov_score": 52.12751240918601
+      },
+      {
+        "country": "Germany",
+        "base_rank": 2,
+        "equal_rank": 1,
+        "gov_rank": 1,
+        "equal_score": 21.842457361493263,
+        "gov_score": 21.85186947672034
+      },
+      {
+        "country": "Japan",
+        "base_rank": 3,
+        "equal_rank": 3,
+        "gov_rank": 2,
+        "equal_score": 27.018910016468727,
+        "gov_score": 23.281627654246588
+      },
+      {
+        "country": "South Korea",
+        "base_rank": 1,
+        "equal_rank": 2,
+        "gov_rank": 3,
+        "equal_score": 22.863380033807207,
+        "gov_score": 24.99287072975409
+      },
+      {
+        "country": "United States",
+        "base_rank": 7,
+        "equal_rank": 7,
+        "gov_rank": 6,
+        "equal_score": 39.709741466749286,
+        "gov_score": 36.99987772958439
+      },
+      {
+        "country": "Vietnam",
+        "base_rank": 5,
+        "equal_rank": 6,
+        "gov_rank": 7,
+        "equal_score": 33.13280729946877,
+        "gov_score": 47.97119557296755
+      },
+      {
+        "country": "India",
+        "base_rank": 11,
+        "equal_rank": 11,
+        "gov_rank": 11,
+        "equal_score": 50.175882196790006,
+        "gov_score": 60.39919116131952
+      },
+      {
+        "country": "Mexico",
+        "base_rank": 12,
+        "equal_rank": 12,
+        "gov_rank": 12,
+        "equal_score": 52.38753344086317,
+        "gov_score": 65.16692666247583
+      },
+      {
+        "country": "Indonesia",
+        "base_rank": 10,
+        "equal_rank": 10,
+        "gov_rank": 10,
+        "equal_score": 46.94793984269342,
+        "gov_score": 56.876622050960584
+      },
+      {
+        "country": "Malaysia",
+        "base_rank": 6,
+        "equal_rank": 5,
+        "gov_rank": 5,
+        "equal_score": 32.79680614301103,
+        "gov_score": 36.9571219947116
+      },
+      {
+        "country": "Thailand",
+        "base_rank": 9,
+        "equal_rank": 8,
+        "gov_rank": 9,
+        "equal_score": 42.90423140745701,
+        "gov_score": 56.14342421558615
+      },
+      {
+        "country": "Poland",
+        "base_rank": 4,
+        "equal_rank": 4,
+        "gov_rank": 4,
+        "equal_score": 31.2251340396873,
+        "gov_score": 32.48894724768144
+      },
+      {
+        "country": "Turkey",
+        "base_rank": 13,
+        "equal_rank": 13,
+        "gov_rank": 13,
+        "equal_score": 64.21381727325635,
+        "gov_score": 71.0975090896343
+      }
+    ],
+    "weights": [
+      {
+        "var": "GDP Growth",
+        "base": 0.15,
+        "equal": 0.125,
+        "gov": 0.1
+      },
+      {
+        "var": "Inflation",
+        "base": 0.15,
+        "equal": 0.125,
+        "gov": 0.1
+      },
+      {
+        "var": "Unemployment",
+        "base": 0.1,
+        "equal": 0.125,
+        "gov": 0.05
+      },
+      {
+        "var": "Government Debt",
+        "base": 0.15,
+        "equal": 0.125,
+        "gov": 0.1
+      },
+      {
+        "var": "Current Account Balance",
+        "base": 0.1,
+        "equal": 0.125,
+        "gov": 0.05
+      },
+      {
+        "var": "Political Stability",
+        "base": 0.15,
+        "equal": 0.125,
+        "gov": 0.2
+      },
+      {
+        "var": "Regulatory Quality",
+        "base": 0.1,
+        "equal": 0.125,
+        "gov": 0.2
+      },
+      {
+        "var": "Control of Corruption",
+        "base": 0.1,
+        "equal": 0.125,
+        "gov": 0.2
+      }
+    ],
+    "metrics": [
+      {
+        "metric": "Rank Correlation",
+        "equal": 0.9835164835164836,
+        "gov": 0.967032967032967
+      },
+      {
+        "metric": "Average Absolute Rank Change",
+        "equal": 0.46153846153846156,
+        "gov": 0.6153846153846154
+      },
+      {
+        "metric": "Maximum Rank Change",
+        "equal": 1,
+        "gov": 2
+      },
+      {
+        "metric": "Countries with Unchanged Rank",
+        "equal": 7,
+        "gov": 7
+      }
+    ]
+  },
+  "p1_sources": [
+    [
+      "Source",
+      "Dataset / edition",
+      "Variables used",
+      "URL",
+      "Retrieval date",
+      "Local raw file"
+    ],
+    [
+      "International Monetary Fund (IMF)",
+      "World Economic Outlook database, October 2026 (IMF Data portal, dataset IMF.RES:WEO v9.0.0)",
+      "Real GDP growth; Inflation (CPI avg); Unemployment rate; Gov. gross debt % GDP; Current account % GDP",
+      "https://data.imf.org/en/datasets/IMF.RES:WEO",
+      "2026-11-27",
+      "Raw_IMF_WEO_Oct2026.csv"
+    ],
+    [
+      "World Bank",
+      "Worldwide Governance Indicators (WGI), 2026 update, Governance Estimates and Scores 1996\u20132025",
+      "Political Stability & Absence of Violence/Terrorism; Regulatory Quality; Control of Corruption (estimate)",
+      "https://www.worldbank.org/en/publication/worldwide-governance-indicators",
+      "2026-11-27",
+      "Raw_WGI_2026.xlsx"
+    ],
+    [
+      "Suggested citations (APA)"
+    ],
+    [
+      "International Monetary Fund. (2026). World Economic Outlook database: October 2026 [Data set]. https://data.imf.org/en/datasets/IMF.RES:WEO"
+    ],
+    [
+      "World Bank. (2026). Worldwide Governance Indicators, 2026 update [Data set]. https://www.worldbank.org/en/publication/worldwide-governance-indicators"
+    ]
+  ],
+  "strategies": [
+    {
+      "Portfolio": "A - Equal Weight",
+      "Weighted_Risk": 4.39771871710064,
+      "Weighted_Opportunity": 5.390169907094958,
+      "Weighted_Attractiveness": 5.67624607844371,
+      "Opportunity_to_Risk": 1.225674094647106,
+      "HHI": 0.07692307692307694,
+      "Effective_Countries": 13.0,
+      "Countries_Funded": 13,
+      "Maximum_Country_Weight_Percent": 7.692307692307693,
+      "China_Exposure_Percent": 7.692307692307693,
+      "Beneficiary_Exposure_Percent": 61.53846153846154,
+      "Priority_Exposure_Percent": 46.15384615384615,
+      "Higher_Risk_Exposure_Percent": 53.84615384615385,
+      "Total_Allocation_Millions": 299.9999999999999,
+      "Constraint_Compliance": "FAIL",
+      "Attractiveness_Change_vs_C_Pct": -8.223501760952745,
+      "HHI_Change_vs_C_Pct": -13.16612115253955,
+      "Risk_Reduction_vs_C_Pct": -8.313413756188437,
+      "Opportunity_Change_vs_C_Pct": -8.174488724386563
+    },
+    {
+      "Portfolio": "B - Preliminary",
+      "Weighted_Risk": 4.186639183282988,
+      "Weighted_Opportunity": 5.705453281675338,
+      "Weighted_Attractiveness": 5.998339470241278,
+      "Opportunity_to_Risk": 1.362776449534244,
+      "HHI": 0.08128800656341628,
+      "Effective_Countries": 12.30193779226037,
+      "Countries_Funded": 13,
+      "Maximum_Country_Weight_Percent": 10.36824257800972,
+      "China_Exposure_Percent": 7.077807958575168,
+      "Beneficiary_Exposure_Percent": 56.62407375076716,
+      "Priority_Exposure_Percent": 56.82144953358063,
+      "Higher_Risk_Exposure_Percent": 44.04460868812139,
+      "Total_Allocation_Millions": 299.9999999999999,
+      "Constraint_Compliance": "FAIL",
+      "Attractiveness_Change_vs_C_Pct": -3.015728314100508,
+      "HHI_Change_vs_C_Pct": -8.238812122169648,
+      "Risk_Reduction_vs_C_Pct": -3.114639948088294,
+      "Opportunity_Change_vs_C_Pct": -2.80340440486696
+    },
+    {
+      "Portfolio": "C - Original Constrained",
+      "Weighted_Risk": 4.060179219353039,
+      "Weighted_Opportunity": 5.870013498663146,
+      "Weighted_Attractiveness": 6.184857983640841,
+      "Opportunity_to_Risk": 1.445752313268204,
+      "HHI": 0.08858648023567663,
+      "Effective_Countries": 11.28840425016986,
+      "Countries_Funded": 13,
+      "Maximum_Country_Weight_Percent": 11.73133432241295,
+      "China_Exposure_Percent": 5.0,
+      "Beneficiary_Exposure_Percent": 55.46381785884387,
+      "Priority_Exposure_Percent": 65.0,
+      "Higher_Risk_Exposure_Percent": 38.08036134881647,
+      "Total_Allocation_Millions": 299.9999999999999,
+      "Constraint_Compliance": "PASS",
+      "Attractiveness_Change_vs_C_Pct": 0.0,
+      "HHI_Change_vs_C_Pct": 0.0,
+      "Risk_Reduction_vs_C_Pct": 0.0,
+      "Opportunity_Change_vs_C_Pct": 0.0
+    },
+    {
+      "Portfolio": "D - Maximum Attractiveness",
+      "Weighted_Risk": 3.616868775988446,
+      "Weighted_Opportunity": 6.486656768728279,
+      "Weighted_Attractiveness": 6.817018629444915,
+      "Opportunity_to_Risk": 1.793445427656013,
+      "HHI": 0.14,
+      "Effective_Countries": 7.142857142857143,
+      "Countries_Funded": 8,
+      "Maximum_Country_Weight_Percent": 15.0,
+      "China_Exposure_Percent": 0.0,
+      "Beneficiary_Exposure_Percent": 50.0,
+      "Priority_Exposure_Percent": 90.0,
+      "Higher_Risk_Exposure_Percent": 20.0,
+      "Total_Allocation_Millions": 300.0,
+      "Constraint_Compliance": "PASS",
+      "Attractiveness_Change_vs_C_Pct": 10.22110204431792,
+      "HHI_Change_vs_C_Pct": 58.03765950237798,
+      "Risk_Reduction_vs_C_Pct": 10.91849446575002,
+      "Opportunity_Change_vs_C_Pct": 10.50497192562794
+    },
+    {
+      "Portfolio": "E1 - Diversified Lambda 10",
+      "Weighted_Risk": 3.739394401939683,
+      "Weighted_Opportunity": 6.374391603421983,
+      "Weighted_Attractiveness": 6.669939552925839,
+      "Opportunity_to_Risk": 1.704658807884904,
+      "HHI": 0.1197672654717516,
+      "Effective_Countries": 8.34952685995708,
+      "Countries_Funded": 11,
+      "Maximum_Country_Weight_Percent": 15.0,
+      "China_Exposure_Percent": 4.280349804666084,
+      "Beneficiary_Exposure_Percent": 49.99999999999996,
+      "Priority_Exposure_Percent": 81.15091004526013,
+      "Higher_Risk_Exposure_Percent": 24.44301152110798,
+      "Total_Allocation_Millions": 299.9999999999999,
+      "Constraint_Compliance": "PASS",
+      "Attractiveness_Change_vs_C_Pct": 7.843051054172223,
+      "HHI_Change_vs_C_Pct": 35.19813085825418,
+      "Risk_Reduction_vs_C_Pct": 7.900755116530823,
+      "Opportunity_Change_vs_C_Pct": 8.5924522128221
+    },
+    {
+      "Portfolio": "E2 - Diversified Lambda 20",
+      "Weighted_Risk": 3.998320978522514,
+      "Weighted_Opportunity": 5.962203671564011,
+      "Weighted_Attractiveness": 6.287087085817961,
+      "Opportunity_to_Risk": 1.491176847379373,
+      "HHI": 0.09303105449988079,
+      "Effective_Countries": 10.74909883990707,
+      "Countries_Funded": 13,
+      "Maximum_Country_Weight_Percent": 12.8679481042205,
+      "China_Exposure_Percent": 5.0,
+      "Beneficiary_Exposure_Percent": 53.07467088189321,
+      "Priority_Exposure_Percent": 67.26800285110967,
+      "Higher_Risk_Exposure_Percent": 34.32968492234203,
+      "Total_Allocation_Millions": 299.9999999999999,
+      "Constraint_Compliance": "PASS",
+      "Attractiveness_Change_vs_C_Pct": 1.652893283039325,
+      "HHI_Change_vs_C_Pct": 5.017215101423789,
+      "Risk_Reduction_vs_C_Pct": 1.523534737966126,
+      "Opportunity_Change_vs_C_Pct": 1.570527442941327
+    },
+    {
+      "Portfolio": "E3 - Original HHI Cap",
+      "Weighted_Risk": 4.060179219353039,
+      "Weighted_Opportunity": 5.870013498663146,
+      "Weighted_Attractiveness": 6.184857983640841,
+      "Opportunity_to_Risk": 1.445752313268204,
+      "HHI": 0.08858648023567663,
+      "Effective_Countries": 11.28840425016986,
+      "Countries_Funded": 13,
+      "Maximum_Country_Weight_Percent": 11.73133432241295,
+      "China_Exposure_Percent": 5.0,
+      "Beneficiary_Exposure_Percent": 55.46381785884387,
+      "Priority_Exposure_Percent": 65.0,
+      "Higher_Risk_Exposure_Percent": 38.08036134881647,
+      "Total_Allocation_Millions": 299.9999999999999,
+      "Constraint_Compliance": "PASS",
+      "Attractiveness_Change_vs_C_Pct": 0.0,
+      "HHI_Change_vs_C_Pct": 0.0,
+      "Risk_Reduction_vs_C_Pct": 0.0,
+      "Opportunity_Change_vs_C_Pct": 0.0
+    }
+  ],
+  "strategy_alloc": {
+    "Poland": {
+      "A - Equal Weight": 23.07692307692308,
+      "B - Preliminary": 31.10472773402916,
+      "C - Original Constrained": 35.19400296723885,
+      "D - Maximum Attractiveness": 45.0,
+      "E1 - Diversified Lambda 10": 45.0,
+      "E2 - Diversified Lambda 20": 38.60384431266151,
+      "E3 - Original HHI Cap": 35.19400296723885
+    },
+    "Germany": {
+      "A - Equal Weight": 23.07692307692308,
+      "B - Preliminary": 30.656898412460983,
+      "C - Original Constrained": 34.74617364567067,
+      "D - Maximum Attractiveness": 45.0,
+      "E1 - Diversified Lambda 10": 45.0,
+      "E2 - Diversified Lambda 20": 37.77769790169,
+      "E3 - Original HHI Cap": 34.74617364567067
+    },
+    "South Korea": {
+      "A - Equal Weight": 23.07692307692308,
+      "B - Preliminary": 28.870900770594297,
+      "C - Original Constrained": 32.96017600380399,
+      "D - Maximum Attractiveness": 45.0,
+      "E1 - Diversified Lambda 10": 41.01997450262265,
+      "E2 - Diversified Lambda 20": 34.4829255938526,
+      "E3 - Original HHI Cap": 32.96017600380399
+    },
+    "Malaysia": {
+      "A - Equal Weight": 23.07692307692308,
+      "B - Preliminary": 27.86709132963362,
+      "C - Original Constrained": 31.95636656284331,
+      "D - Maximum Attractiveness": 45.0,
+      "E1 - Diversified Lambda 10": 44.51201485067416,
+      "E2 - Diversified Lambda 20": 32.631113565992024,
+      "E3 - Original HHI Cap": 31.95636656284331
+    },
+    "Japan": {
+      "A - Equal Weight": 23.07692307692308,
+      "B - Preliminary": 26.905864986695317,
+      "C - Original Constrained": 30.995140219905,
+      "D - Maximum Attractiveness": 45.0,
+      "E1 - Diversified Lambda 10": 33.76985752283414,
+      "E2 - Diversified Lambda 20": 30.857867360311975,
+      "E3 - Original HHI Cap": 30.995140219905
+    },
+    "Vietnam": {
+      "A - Equal Weight": 23.07692307692308,
+      "B - Preliminary": 25.05886536732852,
+      "C - Original Constrained": 29.1481406005382,
+      "D - Maximum Attractiveness": 45.0,
+      "E1 - Diversified Lambda 10": 34.150883259649454,
+      "E2 - Diversified Lambda 20": 27.45055981882086,
+      "E3 - Original HHI Cap": 29.1481406005382
+    },
+    "United States": {
+      "A - Equal Weight": 23.07692307692308,
+      "B - Preliminary": 22.4606907022224,
+      "C - Original Constrained": 19.90705655408871,
+      "D - Maximum Attractiveness": 14.99999999999998,
+      "E1 - Diversified Lambda 10": 17.36911856054494,
+      "E2 - Diversified Lambda 20": 22.65749649846566,
+      "E3 - Original HHI Cap": 19.90705655408871
+    },
+    "China": {
+      "A - Equal Weight": 23.07692307692308,
+      "B - Preliminary": 21.233423875725503,
+      "C - Original Constrained": 15.0,
+      "D - Maximum Attractiveness": 0.0,
+      "E1 - Diversified Lambda 10": 12.841049413998253,
+      "E2 - Diversified Lambda 20": 15.0,
+      "E3 - Original HHI Cap": 15.0
+    },
+    "Thailand": {
+      "A - Equal Weight": 23.07692307692308,
+      "B - Preliminary": 20.44152255093121,
+      "C - Original Constrained": 15.0,
+      "D - Maximum Attractiveness": 15.000000000000012,
+      "E1 - Diversified Lambda 10": 15.0,
+      "E2 - Diversified Lambda 20": 15.0,
+      "E3 - Original HHI Cap": 15.0
+    },
+    "Mexico": {
+      "A - Equal Weight": 23.07692307692308,
+      "B - Preliminary": 17.64616817239021,
+      "C - Original Constrained": 15.0,
+      "D - Maximum Attractiveness": 0.0,
+      "E1 - Diversified Lambda 10": 6.801300788583071,
+      "E2 - Diversified Lambda 20": 13.77576203992644,
+      "E3 - Original HHI Cap": 15.0
+    },
+    "India": {
+      "A - Equal Weight": 23.07692307692308,
+      "B - Preliminary": 17.032139905608776,
+      "C - Original Constrained": 14.47850564126847,
+      "D - Maximum Attractiveness": 0.0,
+      "E1 - Diversified Lambda 10": 4.5358011010931545,
+      "E2 - Diversified Lambda 20": 12.64301578906592,
+      "E3 - Original HHI Cap": 14.47850564126847
+    },
+    "Turkey": {
+      "A - Equal Weight": 23.07692307692308,
+      "B - Preliminary": 15.414103646832327,
+      "C - Original Constrained": 12.86046944707591,
+      "D - Maximum Attractiveness": 0.0,
+      "E1 - Diversified Lambda 10": 2.5458173536633095e-14,
+      "E2 - Diversified Lambda 20": 9.658095772521438,
+      "E3 - Original HHI Cap": 12.86046944707591
+    },
+    "Indonesia": {
+      "A - Equal Weight": 23.07692307692308,
+      "B - Preliminary": 15.307602545547647,
+      "C - Original Constrained": 12.75396835756686,
+      "D - Maximum Attractiveness": 0.0,
+      "E1 - Diversified Lambda 10": 0.0,
+      "E2 - Diversified Lambda 20": 9.461621346691446,
+      "E3 - Original HHI Cap": 12.75396835756686
+    }
+  },
+  "strategy_rationale": [
+    {
+      "Portfolio": "A - Equal Weight",
+      "Strategic_Decision": "Benchmark",
+      "Rationale": "Simple diversification benchmark; fails strategic constraints."
+    },
+    {
+      "Portfolio": "B - Preliminary",
+      "Strategic_Decision": "Benchmark",
+      "Rationale": "Attractiveness-based allocation before strategic constraints."
+    },
+    {
+      "Portfolio": "C - Original Constrained",
+      "Strategic_Decision": "Proposed Primary Recommendation",
+      "Rationale": "Funds all 13 countries, maintains broad diversification and satisfies all constraints."
+    },
+    {
+      "Portfolio": "D - Maximum Attractiveness",
+      "Strategic_Decision": "Concentrated Alternative",
+      "Rationale": "Highest modeled attractiveness but funds only eight countries and increases HHI."
+    },
+    {
+      "Portfolio": "E1 - Diversified Lambda 10",
+      "Strategic_Decision": "Growth-Oriented Alternative",
+      "Rationale": "Improves attractiveness substantially but funds only 11 countries."
+    },
+    {
+      "Portfolio": "E2 - Diversified Lambda 20",
+      "Strategic_Decision": "Balanced Alternative",
+      "Rationale": "Funds all 13 countries with modest attractiveness and concentration increases."
+    },
+    {
+      "Portfolio": "E3 - Original HHI Cap",
+      "Strategic_Decision": "Validation Model",
+      "Rationale": "Tests maximum attractiveness at the original portfolio concentration limit."
+    }
+  ],
+  "constraint_audit": [
+    {
+      "Constraint": "Maximum country exposure",
+      "Rule": "<=",
+      "Limit": 0.15,
+      "Preliminary_Actual": 0.1036824257800972,
+      "Preliminary_Status": "PASS",
+      "Final_Actual": 0.1173133432241295,
+      "Final_Status": "PASS",
+      "Slack_PP": 3.26866567758705,
+      "Binding": "No",
+      "Limit_Percent": 15,
+      "Preliminary_Percent": 10.36824257800972,
+      "Final_Percent": 11.73133432241295,
+      "Final_USD_Millions": 35.19400296723885
+    },
+    {
+      "Constraint": "China exposure",
+      "Rule": "<=",
+      "Limit": 0.05,
+      "Preliminary_Actual": 0.07077807958575168,
+      "Preliminary_Status": "FAIL",
+      "Final_Actual": 0.05,
+      "Final_Status": "PASS",
+      "Slack_PP": 6.938893903907228e-16,
+      "Binding": "Yes",
+      "Limit_Percent": 5,
+      "Preliminary_Percent": 7.077807958575168,
+      "Final_Percent": 5.0,
+      "Final_USD_Millions": 15.0
+    },
+    {
+      "Constraint": "Diversification beneficiaries",
+      "Rule": ">=",
+      "Limit": 0.5,
+      "Preliminary_Actual": 0.5662407375076716,
+      "Preliminary_Status": "PASS",
+      "Final_Actual": 0.5546381785884387,
+      "Final_Status": "PASS",
+      "Slack_PP": 5.463817858843867,
+      "Binding": "No",
+      "Limit_Percent": 50,
+      "Preliminary_Percent": 56.62407375076716,
+      "Final_Percent": 55.46381785884387,
+      "Final_USD_Millions": 166.3914535765316
+    },
+    {
+      "Constraint": "Priority investment countries",
+      "Rule": ">=",
+      "Limit": 0.65,
+      "Preliminary_Actual": 0.5682144953358063,
+      "Preliminary_Status": "FAIL",
+      "Final_Actual": 0.65,
+      "Final_Status": "PASS",
+      "Slack_PP": 0.0,
+      "Binding": "Yes",
+      "Limit_Percent": 65,
+      "Preliminary_Percent": 56.82144953358063,
+      "Final_Percent": 65.0,
+      "Final_USD_Millions": 195.0
+    },
+    {
+      "Constraint": "Maximum limited-exposure country",
+      "Rule": "<=",
+      "Limit": 0.05,
+      "Preliminary_Actual": 0.06813840850310406,
+      "Preliminary_Status": "FAIL",
+      "Final_Actual": 0.05,
+      "Final_Status": "PASS",
+      "Slack_PP": 0.0,
+      "Binding": "Yes",
+      "Limit_Percent": 5,
+      "Preliminary_Percent": 6.813840850310406,
+      "Final_Percent": 5.0,
+      "Final_USD_Millions": 15.0
+    },
+    {
+      "Constraint": "Minimum country exposure",
+      "Rule": ">=",
+      "Limit": 0.0,
+      "Preliminary_Actual": 0.05102534181849216,
+      "Preliminary_Status": "PASS",
+      "Final_Actual": 0.04251322785855619,
+      "Final_Status": "PASS",
+      "Slack_PP": 4.251322785855619,
+      "Binding": "No",
+      "Limit_Percent": 0,
+      "Preliminary_Percent": 5.102534181849217,
+      "Final_Percent": 4.251322785855619,
+      "Final_USD_Millions": 12.75396835756686
+    }
+  ],
+  "scenarios": {
+    "names": [
+      "Base Case",
+      "Risk Focused",
+      "Balanced",
+      "Opportunity Focused",
+      "No Cluster Penalty",
+      "Strong Cluster Penalty"
+    ],
+    "alloc": {
+      "Poland": [
+        35.19400296723885,
+        33.80084490950435,
+        35.932404106250544,
+        36.7009642037645,
+        34.31581650887148,
+        36.22018239349414
+      ],
+      "Germany": [
+        34.746173645670666,
+        34.67628180540713,
+        34.783217695962186,
+        34.82177475615904,
+        33.90028558736508,
+        35.7346117174516
+      ],
+      "South Korea": [
+        32.96017600380399,
+        34.01857301875738,
+        32.399204798629675,
+        31.815321508067107,
+        32.243097849238666,
+        33.79809697168517
+      ],
+      "Malaysia": [
+        31.956366562843307,
+        31.98839317724432,
+        31.93939182283625,
+        31.921723775831914,
+        31.31168526962699,
+        32.70969028034502
+      ],
+      "Japan": [
+        30.995140219905,
+        31.90122640229736,
+        30.514896739508615,
+        30.015038391073947,
+        30.41978458208256,
+        31.66745542763489
+      ],
+      "Vietnam": [
+        29.1481406005382,
+        28.61468068678948,
+        29.43088483681273,
+        29.725177365103495,
+        32.809330202815225,
+        24.86996320938919
+      ],
+      "United States": [
+        19.907056554088708,
+        20.151255281063424,
+        19.846816637761854,
+        19.78411636343253,
+        17.714983639122284,
+        22.803303923130617
+      ],
+      "Thailand": [
+        15.0,
+        15.0,
+        15.0,
+        15.0,
+        14.999999999999998,
+        15.0
+      ],
+      "Mexico": [
+        15.0,
+        14.47782851220902,
+        15.0,
+        15.0,
+        15.0,
+        14.206559274055394
+      ],
+      "China": [
+        14.999999999999998,
+        15.0,
+        14.999999999999998,
+        15.0,
+        15.0,
+        14.999999999999998
+      ],
+      "India": [
+        14.478505641268468,
+        14.536062784600569,
+        14.517189609825532,
+        14.55745350492346,
+        15.0,
+        13.658277436278034
+      ],
+      "Turkey": [
+        12.86046944707591,
+        11.633268136061972,
+        13.58010053518811,
+        14.329123945800552,
+        13.700637852873806,
+        12.213478876513028
+      ],
+      "Indonesia": [
+        12.753968357566857,
+        14.201585286065026,
+        12.055893217224462,
+        11.329306185843434,
+        13.58437850800386,
+        12.118380490022844
+      ]
+    },
+    "metrics": [
+      {
+        "Scenario": "Base Case",
+        "Safety_Weight": 0.6,
+        "Opportunity_Weight": 0.4,
+        "Cluster_Multiplier": 0.85,
+        "Weighted_Risk": 4.060179219353039,
+        "Weighted_Opportunity": 5.870013498663146,
+        "Opportunity_to_Risk": 1.445752313268204,
+        "HHI": 0.08858648023567663,
+        "Effective_Countries": 11.28840425016986,
+        "China_Exposure_Percent": 5,
+        "Beneficiary_Exposure_Percent": 55.46381785884387,
+        "Priority_Exposure_Percent": 65,
+        "Higher_Risk_Exposure_Percent": 38.08036134881647,
+        "Total_Allocation_Millions": 299.9999999999999,
+        "Compliance": "PASS"
+      },
+      {
+        "Scenario": "Risk Focused",
+        "Safety_Weight": 0.8,
+        "Opportunity_Weight": 0.2,
+        "Cluster_Multiplier": 0.85,
+        "Weighted_Risk": 4.050086322446512,
+        "Weighted_Opportunity": 5.843064453042932,
+        "Opportunity_to_Risk": 1.442701213714711,
+        "HHI": 0.08862162358654103,
+        "Effective_Countries": 11.2839277766501,
+        "China_Exposure_Percent": 5,
+        "Beneficiary_Exposure_Percent": 54.75088783082492,
+        "Priority_Exposure_Percent": 65,
+        "Higher_Risk_Exposure_Percent": 37.82114180190869,
+        "Total_Allocation_Millions": 300.0,
+        "Compliance": "PASS"
+      },
+      {
+        "Scenario": "Balanced",
+        "Safety_Weight": 0.5,
+        "Opportunity_Weight": 0.5,
+        "Cluster_Multiplier": 0.85,
+        "Weighted_Risk": 4.06540357337032,
+        "Weighted_Opportunity": 5.883485507470684,
+        "Opportunity_to_Risk": 1.447208229463214,
+        "HHI": 0.08863986268519897,
+        "Effective_Countries": 11.28160592431716,
+        "China_Exposure_Percent": 5,
+        "Beneficiary_Exposure_Percent": 55.81862137604588,
+        "Priority_Exposure_Percent": 65,
+        "Higher_Risk_Exposure_Percent": 38.19468939968361,
+        "Total_Allocation_Millions": 299.9999999999999,
+        "Compliance": "PASS"
+      },
+      {
+        "Scenario": "Opportunity Focused",
+        "Safety_Weight": 0.4,
+        "Opportunity_Weight": 0.6,
+        "Cluster_Multiplier": 0.85,
+        "Weighted_Risk": 4.070841308676024,
+        "Weighted_Opportunity": 5.897507761613245,
+        "Opportunity_to_Risk": 1.448719641574856,
+        "HHI": 0.08874693650753249,
+        "Effective_Countries": 11.26799458497504,
+        "China_Exposure_Percent": 5,
+        "Beneficiary_Exposure_Percent": 56.18791632708913,
+        "Priority_Exposure_Percent": 65,
+        "Higher_Risk_Exposure_Percent": 38.31368700055698,
+        "Total_Allocation_Millions": 299.9999999999999,
+        "Compliance": "PASS"
+      },
+      {
+        "Scenario": "No Cluster Penalty",
+        "Safety_Weight": 0.6,
+        "Opportunity_Weight": 0.4,
+        "Cluster_Multiplier": 1.0,
+        "Weighted_Risk": 4.071780706956385,
+        "Weighted_Opportunity": 5.870902438878532,
+        "Opportunity_to_Risk": 1.441851332722427,
+        "HHI": 0.08816358359612846,
+        "Effective_Countries": 11.34255164332854,
+        "China_Exposure_Percent": 5,
+        "Beneficiary_Exposure_Percent": 56.90728278073045,
+        "Priority_Exposure_Percent": 65,
+        "Higher_Risk_Exposure_Percent": 40.0314488545643,
+        "Total_Allocation_Millions": 300.0,
+        "Compliance": "PASS"
+      },
+      {
+        "Scenario": "Strong Cluster Penalty",
+        "Safety_Weight": 0.6,
+        "Opportunity_Weight": 0.4,
+        "Cluster_Multiplier": 0.7,
+        "Weighted_Risk": 4.046404324030105,
+        "Weighted_Opportunity": 5.866436588574647,
+        "Opportunity_to_Risk": 1.449790015727306,
+        "HHI": 0.08974257598187121,
+        "Effective_Countries": 11.14298301624425,
+        "China_Exposure_Percent": 5,
+        "Beneficiary_Exposure_Percent": 53.66551065336589,
+        "Priority_Exposure_Percent": 65,
+        "Higher_Risk_Exposure_Percent": 35.68888642875283,
+        "Total_Allocation_Millions": 299.9999999999999,
+        "Compliance": "PASS"
+      }
+    ]
+  },
+  "industries": [
+    {
+      "Industry_Rank": 1,
+      "Broad_Industry": "Semiconductors & Electronics",
+      "Companies": 12,
+      "Countries": 7,
+      "Allocation_Millions": 96.47953333333334,
+      "Portfolio_Weight_Pct": 32.15983372449988
+    },
+    {
+      "Industry_Rank": 2,
+      "Broad_Industry": "Industrial Automation & Machinery",
+      "Companies": 6,
+      "Countries": 5,
+      "Allocation_Millions": 50.08863333333333,
+      "Portfolio_Weight_Pct": 16.69620554570927
+    },
+    {
+      "Industry_Rank": 3,
+      "Broad_Industry": "Materials, Mining & Chemicals",
+      "Companies": 6,
+      "Countries": 5,
+      "Allocation_Millions": 46.5321,
+      "Portfolio_Weight_Pct": 15.51069482976839
+    },
+    {
+      "Industry_Rank": 4,
+      "Broad_Industry": "Automotive & Mobility",
+      "Companies": 7,
+      "Countries": 5,
+      "Allocation_Millions": 44.8921,
+      "Portfolio_Weight_Pct": 14.96402834532388
+    },
+    {
+      "Industry_Rank": 5,
+      "Broad_Industry": "Consumer Goods & Appliances",
+      "Companies": 3,
+      "Countries": 3,
+      "Allocation_Millions": 19.00286666666667,
+      "Portfolio_Weight_Pct": 6.334286777459964
+    },
+    {
+      "Industry_Rank": 6,
+      "Broad_Industry": "Infrastructure & Construction",
+      "Companies": 2,
+      "Countries": 2,
+      "Allocation_Millions": 16.73133333333333,
+      "Portfolio_Weight_Pct": 5.577109252074694
+    },
+    {
+      "Industry_Rank": 7,
+      "Broad_Industry": "Technology Services",
+      "Companies": 2,
+      "Countries": 2,
+      "Allocation_Millions": 14.5422,
+      "Portfolio_Weight_Pct": 4.847398384200538
+    },
+    {
+      "Industry_Rank": 8,
+      "Broad_Industry": "Energy & Petrochemicals",
+      "Companies": 1,
+      "Countries": 1,
+      "Allocation_Millions": 11.73133333333333,
+      "Portfolio_Weight_Pct": 3.910443140963398
+    }
+  ],
+  "exec_recs": [
+    {
+      "Strategic_Priority": "Core Investment",
+      "Target_Countries": "Poland, Germany, South Korea, Malaysia and Japan",
+      "Executive_Recommendation": "Prioritize countries with substantial allocations and stable results across tested scenarios."
+    },
+    {
+      "Strategic_Priority": "Phased Growth",
+      "Target_Countries": "Vietnam",
+      "Executive_Recommendation": "Retain manufacturing diversification exposure but release capital gradually because the allocation is assumption sensitive."
+    },
+    {
+      "Strategic_Priority": "Defensive Investment",
+      "Target_Countries": "United States",
+      "Executive_Recommendation": "Maintain selective advanced manufacturing exposure while monitoring policy and cost conditions."
+    },
+    {
+      "Strategic_Priority": "Controlled China Exposure",
+      "Target_Countries": "China",
+      "Executive_Recommendation": "Maintain the modeled 5% portfolio cap while preserving selective supply-chain access."
+    },
+    {
+      "Strategic_Priority": "Selective Diversification",
+      "Target_Countries": "Mexico, Thailand and India",
+      "Executive_Recommendation": "Pursue targeted sector opportunities subject to country-specific due diligence."
+    },
+    {
+      "Strategic_Priority": "Limited Opportunistic Investment",
+      "Target_Countries": "Turkey and Indonesia",
+      "Executive_Recommendation": "Use cautious, conditional capital deployment and monitor country-specific risk drivers."
+    },
+    {
+      "Strategic_Priority": "Portfolio Governance",
+      "Target_Countries": "All 13 countries",
+      "Executive_Recommendation": "Apply monitoring triggers and reassess portfolio constraints before each capital release."
+    }
+  ],
+  "limitations": [
+    {
+      "Limitation": "Country-level aggregation",
+      "Interpretation": "Country indicators do not capture individual company or project-level investment risk."
+    },
+    {
+      "Limitation": "Opportunity measurement",
+      "Interpretation": "Manufacturing opportunity scores are proxy indicators rather than expected financial returns."
+    },
+    {
+      "Limitation": "Model assumptions",
+      "Interpretation": "Weights, penalties and portfolio constraints reflect selected analytical and managerial assumptions."
+    },
+    {
+      "Limitation": "Sensitivity analysis",
+      "Interpretation": "Observed allocation ranges reflect tested scenarios and are not statistical confidence intervals."
+    },
+    {
+      "Limitation": "Portfolio concentration",
+      "Interpretation": "Improved modeled risk-opportunity outcomes come with increased concentration versus equal weight."
+    },
+    {
+      "Limitation": "Forward-looking framework",
+      "Interpretation": "The 2027-2029 monitoring and deployment plan does not constitute a numerical forecast."
+    },
+    {
+      "Limitation": "External research",
+      "Interpretation": "Sector recommendations require source verification and investment-specific due diligence."
+    },
+    {
+      "Limitation": "Interim deployment",
+      "Interpretation": "Final allocation compliance does not guarantee compliance at each intermediate deployment stage."
+    }
+  ],
+  "review_register": [
+    {
+      "Issue": "Country source metadata",
+      "Status": "Partial / not independently certified",
+      "Required action": "Check original publication year, claim and URL; Poland and Turkey automotive claims unresolved."
+    },
+    {
+      "Issue": "Company evidence",
+      "Status": "Pending in original tracker",
+      "Required action": "Record official issuer or exchange evidence per company; do not mark verified without source."
+    },
+    {
+      "Issue": "Market data",
+      "Status": "Pending independent reconciliation",
+      "Required action": "Check adjusted prices, FX, corporate actions and listing access."
+    },
+    {
+      "Issue": "Backtest",
+      "Status": "Retrospective",
+      "Required action": "Disclose selection bias, short holdout and transaction costs."
+    },
+    {
+      "Issue": "China exposure",
+      "Status": "Limitation",
+      "Required action": "Direct geographic weight does not measure indirect supplier exposure."
+    },
+    {
+      "Issue": "Industry grouping",
+      "Status": "Analyst-defined",
+      "Required action": "Do not describe as standard industry classification."
+    },
+    {
+      "Issue": "Capital rounding",
+      "Status": "Open",
+      "Required action": "$100 difference retained; reconcile before actual execution."
+    }
+  ],
+  "opp_dictionary": [
+    {
+      "Indicator_Code": "BX.KLT.DINV.WD.GD.ZS",
+      "Variable": "FDI_Inflows_GDP",
+      "Unit": "% of GDP",
+      "Definition": "Foreign direct investment net inflows relative to GDP",
+      "Analytical_Role": "Primary opportunity indicator",
+      "Source": "World Bank",
+      "Source_URL": "https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS",
+      "Retrieval_Date": "2026-11-29",
+      "Study_Period": "2020-2025",
+      "Opportunity_Direction": "Higher generally more attractive"
+    },
+    {
+      "Indicator_Code": "LP.LPI.OVRL.XQ",
+      "Variable": "Logistics_Performance",
+      "Unit": "Index, 1-5",
+      "Definition": "Overall logistics performance, measured in the 2022 survey and published in the 2023 LPI report",
+      "Analytical_Role": "Primary opportunity indicator",
+      "Source": "World Bank",
+      "Source_URL": "https://data.worldbank.org/indicator/LP.LPI.OVRL.XQ",
+      "Retrieval_Date": "2026-11-29",
+      "Study_Period": "2022 survey; 2023 report",
+      "Opportunity_Direction": "Higher generally more attractive"
+    },
+    {
+      "Indicator_Code": "TX.VAL.MANF.ZS.UN",
+      "Variable": "Manufacturing_Exports_Share",
+      "Unit": "% of merchandise exports",
+      "Definition": "Manufactures as a share of merchandise exports",
+      "Analytical_Role": "Primary opportunity indicator",
+      "Source": "World Bank",
+      "Source_URL": "https://data.worldbank.org/indicator/TX.VAL.MANF.ZS.UN",
+      "Retrieval_Date": "2026-11-29",
+      "Study_Period": "2020-2025",
+      "Opportunity_Direction": "Higher generally more attractive"
+    },
+    {
+      "Indicator_Code": "NV.IND.MANF.ZS",
+      "Variable": "Manufacturing_Share_GDP",
+      "Unit": "% of GDP",
+      "Definition": "Manufacturing value added relative to GDP",
+      "Analytical_Role": "Supporting analysis",
+      "Source": "World Bank",
+      "Source_URL": "https://data.worldbank.org/indicator/NV.IND.MANF.ZS",
+      "Retrieval_Date": "2026-11-29",
+      "Study_Period": "2020-2025",
+      "Opportunity_Direction": "Not scored"
+    },
+    {
+      "Indicator_Code": "NV.IND.MANF.KD.ZG",
+      "Variable": "Manufacturing_Growth",
+      "Unit": "Annual %",
+      "Definition": "Real annual manufacturing value added growth",
+      "Analytical_Role": "Supporting analysis",
+      "Source": "World Bank",
+      "Source_URL": "https://data.worldbank.org/indicator/NV.IND.MANF.KD.ZG",
+      "Retrieval_Date": "2026-11-29",
+      "Study_Period": "2020-2025",
+      "Opportunity_Direction": "Not scored"
+    },
+    {
+      "Indicator_Code": "NV.IND.MANF.KD",
+      "Variable": "Manufacturing_Constant_USD",
+      "Unit": "Constant US dollars",
+      "Definition": "Inflation-adjusted manufacturing value added",
+      "Analytical_Role": "Supporting analysis",
+      "Source": "World Bank",
+      "Source_URL": "https://data.worldbank.org/indicator/NV.IND.MANF.KD",
+      "Retrieval_Date": "2026-11-29",
+      "Study_Period": "2020-2025",
+      "Opportunity_Direction": "Not scored"
+    },
+    {
+      "Indicator_Code": "NV.IND.MANF.CD",
+      "Variable": "Manufacturing_Current_USD",
+      "Unit": "Current US dollars",
+      "Definition": "Nominal manufacturing value added",
+      "Analytical_Role": "Supporting analysis",
+      "Source": "World Bank",
+      "Source_URL": "https://data.worldbank.org/indicator/NV.IND.MANF.CD",
+      "Retrieval_Date": "2026-11-29",
+      "Study_Period": "2020-2025",
+      "Opportunity_Direction": "Not scored"
+    },
+    {
+      "Indicator_Code": "NV.IND.MANF.KN",
+      "Variable": "Manufacturing_Constant_LCU",
+      "Unit": "Constant local currency",
+      "Definition": "Real manufacturing value added in local currency",
+      "Analytical_Role": "Data investigation",
+      "Source": "World Bank",
+      "Source_URL": "https://data.worldbank.org/indicator/NV.IND.MANF.KN",
+      "Retrieval_Date": "2026-11-29",
+      "Study_Period": "2020-2025",
+      "Opportunity_Direction": "Not scored"
+    },
+    {
+      "Indicator_Code": "NV.IND.MANF.CN",
+      "Variable": "Manufacturing_Current_LCU",
+      "Unit": "Current local currency",
+      "Definition": "Nominal manufacturing value added in local currency",
+      "Analytical_Role": "Data investigation",
+      "Source": "World Bank",
+      "Source_URL": "https://data.worldbank.org/indicator/NV.IND.MANF.CN",
+      "Retrieval_Date": "2026-11-29",
+      "Study_Period": "2020-2025",
+      "Opportunity_Direction": "Not scored"
+    }
+  ]
+}
