@@ -41,8 +41,21 @@ if page=='Executive Overview':
     metrics([('Diversification destinations',f"{base['Beneficiary_Exposure_Percent']:.1f}%"),('Priority countries',f"{base['Priority_Exposure_Percent']:.0f}%"),('China exposure',f"{base['China_Exposure_Percent']:.0f}%"),('Constraints',base['Constraint_Compliance'])])
     a,b=st.columns([1.4,1])
     with a:
-        st.subheader('Recommended country allocation')
-        chart(bars(c,'Allocation ($M)','Country','Role'))
+        st.subheader('Global investment landscape')
+        view=st.radio('Map view',['Country risk','Opportunity','Capital allocation','K-Means cluster'],horizontal=True)
+        iso={'Poland':'POL','Germany':'DEU','South Korea':'KOR','Malaysia':'MYS','Japan':'JPN','Vietnam':'VNM','United States':'USA','China':'CHN','Thailand':'THA','Mexico':'MEX','India':'IND','Turkey':'TUR','Indonesia':'IDN'}
+        m=c.assign(ISO=c.Country.map(iso), **{'K-Means cluster':'Cluster '+c.Cluster})
+        field={'Country risk':'Risk (1–10)','Opportunity':'Opportunity','Capital allocation':'Allocation ($M)','K-Means cluster':'K-Means cluster'}[view]
+        args=dict(data_frame=m,locations='ISO',locationmode='ISO-3',color=field,hover_name='Country',hover_data={'ISO':False,'Risk score':':.2f','Risk (1–10)':':.2f','Opportunity':':.2f','Allocation ($M)':':.2f','Weight (%)':':.2f','K-Means cluster':True})
+        if view=='K-Means cluster':
+            fig=px.choropleth(**args,color_discrete_map={'Cluster 1':colors[0],'Cluster 2':colors[1]})
+        else:
+            scale=['#0D9488','#E5C76B','#B94A48'] if view=='Country risk' else ['#E5F2F0','#0D9488','#182638']
+            fig=px.choropleth(**args,color_continuous_scale=scale,range_color=(1,10) if view in ['Country risk','Opportunity'] else (0,float(m[field].max())))
+        fig.update_geos(projection_type='natural earth',showframe=False,showcoastlines=True,coastlinecolor='#CBD5E1',showcountries=True,countrycolor='white',showland=True,landcolor='#E5EBF0',showocean=True,oceancolor='#F8FAFC')
+        fig.update_layout(height=480,legend_title_text='Cluster',coloraxis_colorbar=dict(title=field,orientation='h',y=-0.12,len=0.75),dragmode='pan')
+        chart(fig)
+        st.caption('Hover over a highlighted country for scores and proposed capital. Risk uses the allocation model’s 1–10 scale; cluster membership is not a strict risk tier.')
     with b:
         st.subheader('Strategic priorities')
         for r in D['exec_recs'][:4]:
