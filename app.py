@@ -118,7 +118,18 @@ elif page=='Capital Allocation':
     alloc=c[['Country','Allocation ($M)']].copy()
     alloc['Selected strategy ($M)']=alloc.Country.map(lambda n:D['strategy_alloc'][n][selected])
     alloc['Difference ($M)']=alloc['Selected strategy ($M)']-alloc['Allocation ($M)']
-    chart(px.bar(alloc.sort_values('Difference ($M)'),x='Difference ($M)',y='Country',orientation='h',color_discrete_sequence=colors))
+    comparison=alloc.rename(columns={'Allocation ($M)':'Original portfolio','Selected strategy ($M)':'Selected strategy'})
+    st.markdown('**Actual capital allocation comparison**')
+    chart(px.bar(comparison.sort_values('Original portfolio'),x=['Original portfolio','Selected strategy'],y='Country',orientation='h',barmode='group',labels={'value':'Allocation ($M)','variable':'Portfolio'},color_discrete_sequence=colors))
+    if alloc['Difference ($M)'].abs().le(0.000001).all():
+        st.info('No change in capital allocation compared to the original portfolio.')
+    else:
+        st.markdown('**Change from original portfolio**')
+        changes=alloc.sort_values('Difference ($M)').copy()
+        changes['Change']=changes['Difference ($M)'].apply(lambda x:'Increase' if x>0 else ('Decrease' if x<0 else 'No change'))
+        fig=px.bar(changes,x='Difference ($M)',y='Country',orientation='h',color='Change',color_discrete_map={'Increase':colors[0],'Decrease':colors[1],'No change':'#94A3B8'})
+        fig.add_vline(x=0,line_color='#94A3B8')
+        chart(fig)
     table(alloc)
     st.caption('Difference versus the official constrained portfolio. These are precomputed team scenarios, not a new optimization.')
     st.subheader('Country allocations and rationale')
