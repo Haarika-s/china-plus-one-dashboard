@@ -41,13 +41,12 @@ if page=='Executive Overview':
     metrics([('Diversification destinations',f"{base['Beneficiary_Exposure_Percent']:.1f}%"),('Priority countries',f"{base['Priority_Exposure_Percent']:.0f}%"),('China exposure',f"{base['China_Exposure_Percent']:.0f}%"),('Constraints',base['Constraint_Compliance'])])
     a,b=st.columns([1.4,1])
     with a:
-        st.subheader('Country investment overview')
-        view=st.radio('Compare countries by',['Country risk','Opportunity','Capital allocation','K-Means cluster'],horizontal=True)
-        field={'Country risk':'Risk (1–10)','Opportunity':'Opportunity','Capital allocation':'Allocation ($M)','K-Means cluster':'Risk score'}[view]
-        ranked=c.assign(Cluster='Cluster '+c.Cluster)
-        fig=bars(ranked,field,'Country','Cluster' if view=='K-Means cluster' else None)
-        chart(fig)
-        st.caption('All 13 countries are included. Cluster membership describes indicator profiles, not strict risk tiers.')
+        st.subheader('Explore the investment landscape')
+        measure=st.radio('Compare by',['Allocation ($M)','Risk score','Opportunity'],horizontal=True)
+        roles=st.multiselect('Country groups',sorted(c.Role.unique()),default=sorted(c.Role.unique()))
+        subset=c[c.Role.isin(roles)]
+        if subset.empty: st.warning('Select at least one country group.')
+        else: chart(bars(subset,measure,'Country','Role'))
     with b:
         st.subheader('Strategic priorities')
         for r in D['exec_recs'][:4]:
@@ -68,6 +67,12 @@ elif page=='Country Risk':
     st.subheader('Historical risk trends')
     p=pd.DataFrame(D['panel']); chosen=st.multiselect('Countries to compare',sorted(c.Country),default=['China','Vietnam','South Korea','Turkey'])
     chart(px.line(p[p.country.isin(chosen)].sort_values('year'),x='year',y='score',color='country',markers=True,labels={'score':'Risk score (0–100)','year':'Year'}))
+    st.subheader('Compare country profiles')
+    pair=st.multiselect('Select up to four countries',sorted(c.Country),default=['India','Vietnam'],max_selections=4,key='profile_compare')
+    if pair:
+        profiles=pd.DataFrame([dict(Country=r['country'],**dict(zip(D['risk_vars'],r['norm']))) for r in D['panel'] if r['year']>=2023]).groupby('Country').mean().reset_index()
+        long=profiles[profiles.Country.isin(pair)].melt(id_vars='Country',var_name='Indicator',value_name='Normalized risk')
+        chart(px.bar(long,x='Indicator',y='Normalized risk',color='Country',barmode='group',range_y=[0,100]))
     st.subheader('K-Means clustering')
     a,b=st.columns(2)
     with a:
@@ -105,6 +110,17 @@ elif page=='Capital Allocation':
         st.subheader('Proposed industry exposure')
         ind=pd.DataFrame(D['industries']);fig=bars(ind,'Allocation_Millions','Broad_Industry');fig.update_xaxes(title='USD millions');fig.update_traces(texttemplate='$%{x:.2f}M');chart(fig)
         st.caption('Analyst-defined industry groups; company diligence pending. Rounded source allocations total $300.0001M.')
+    st.subheader('Interactive portfolio comparison')
+    strategies=pd.DataFrame(D['strategies'])
+    selected=st.selectbox('Explore an existing modeled portfolio',strategies.Portfolio.tolist(),index=strategies.Portfolio.tolist().index('C - Original Constrained'))
+    sr=strategies[strategies.Portfolio==selected].iloc[0]
+    metrics([('Weighted risk',f'{sr.Weighted_Risk:.2f}'),('Weighted opportunity',f'{sr.Weighted_Opportunity:.2f}'),('China exposure',f'{sr.China_Exposure_Percent:.2f}%'),('Constraints',sr.Constraint_Compliance)])
+    alloc=c[['Country','Allocation ($M)']].copy()
+    alloc['Selected strategy ($M)']=alloc.Country.map(lambda n:D['strategy_alloc'][n][selected])
+    alloc['Difference ($M)']=alloc['Selected strategy ($M)']-alloc['Allocation ($M)']
+    chart(px.bar(alloc.sort_values('Difference ($M)'),x='Difference ($M)',y='Country',orientation='h',color_discrete_sequence=colors))
+    table(alloc)
+    st.caption('Difference versus the official constrained portfolio. These are precomputed team scenarios, not a new optimization.')
     st.subheader('Country allocations and rationale')
     q=c[['Country','Allocation ($M)','Weight (%)','Quadrant','rationale']].sort_values('Allocation ($M)',ascending=False);table(q)
     st.download_button('Download allocation CSV',q.to_csv(index=False),'allocation.csv','text/csv')
@@ -122,6 +138,27 @@ elif page=='Sensitivity Analysis':
     chart(px.bar(q.sort_values('Baseline'),x='Country',y=['Baseline','Equal weights','Governance focus'],barmode='group',labels={'value':'Risk rank (1 = lowest)','variable':'Weight scenario'},color_discrete_sequence=colors))
     table(pd.DataFrame(D['risk_sensitivity']['metrics']))
     st.caption('Rank stability applies only to the tested weighting assumptions.')
+    st.subheader('Interactive risk weighting lab')
+    st.caption('Exploratory only: adjusts the eight existing normalized indicators; does not change the official rankings, clusters or allocation.')
+    preset=st.radio('Weight starting point',['Baseline','Equal weights','Governance focus'],horizontal=True)
+    defaults={'Baseline':[15,15,10,15,10,15,10,10],'Equal weights':[12.5]*8,'Governance focus':[10,10,5,10,5,20,20,20]}[preset]
+    weights=[]
+    cols=st.columns(2)
+    for j,var in enumerate(D['risk_vars']):
+        with cols[j%2]: weights.append(st.slider(var,0.0,100.0,float(defaults[j]),0.5,key=f'weight_{preset}_{j}'))
+    if sum(weights)>0:
+        w=[v/sum(weights) for v in weights]
+        st.caption('Inputs are automatically rescaled to sum to 100%.')
+        table(pd.DataFrame({'Indicator':D['risk_vars'],'Effective weight (%)':[100*v for v in w]}))
+        recent=pd.DataFrame([{'Country':r['country'],'Custom score':sum(a*b for a,b in zip(r['norm'],w))} for r in D['panel'] if r['year']>=2023]).groupby('Country',as_index=False).mean()
+        recent=recent.merge(c[['Country','Risk score']],on='Country')
+        recent['Custom rank']=recent['Custom score'].rank(method='min').astype(int)
+        recent['Baseline rank']=recent['Risk score'].rank(method='min').astype(int)
+        recent['Rank change']=recent['Baseline rank']-recent['Custom rank']
+        chart(bars(recent,'Custom score','Country'))
+        table(recent.sort_values('Custom rank'))
+        st.download_button('Download custom risk results',recent.to_csv(index=False),'custom_risk.csv','text/csv')
+    else: st.warning('At least one weight must be positive.')
     st.subheader('Investment allocation scenarios')
     names=D['scenarios']['names'];sel=st.selectbox('Compare base case against',names[1:]);i=names.index(sel)
     q=pd.DataFrame([{'Country':n,'Base case':v[0],sel:v[i]} for n,v in D['scenarios']['alloc'].items()]);chart(px.bar(q.sort_values('Base case'),x=['Base case',sel],y='Country',orientation='h',barmode='group',labels={'value':'USD millions','variable':'Scenario'},color_discrete_sequence=colors))
