@@ -31,7 +31,7 @@ def metrics(items):
             st.metric(label,value)
 st.sidebar.title('CHINA +1')
 st.sidebar.caption('NYU • Foundations of Business Analytics')
-page=st.sidebar.radio('Navigate',['Executive Overview','Country Risk','Risk & Opportunity','Capital Allocation','Sensitivity Analysis','Methodology'])
+page=st.sidebar.radio('Navigate',['Executive Overview','Country Risk','Risk & Opportunity','Capital Allocation','Sensitivity Analysis','Investment Simulator','Methodology'])
 st.sidebar.divider()
 st.sidebar.caption('Risk data: 2020–2025 | Opportunity: 2021–2023 / LPI 2022 survey. Offline academic model; no live data.')
 st.title(page)
@@ -174,6 +174,9 @@ elif page=='Sensitivity Analysis':
     names=D['scenarios']['names'];sel=st.selectbox('Compare base case against',names[1:]);i=names.index(sel)
     q=pd.DataFrame([{'Country':n,'Base case':v[0],sel:v[i]} for n,v in D['scenarios']['alloc'].items()]);chart(px.bar(q.sort_values('Base case'),x=['Base case',sel],y='Country',orientation='h',barmode='group',labels={'value':'USD millions','variable':'Scenario'},color_discrete_sequence=colors))
     table(pd.DataFrame(D['scenarios']['metrics'])[['Scenario','Safety_Weight','Opportunity_Weight','Cluster_Multiplier','Weighted_Risk','Weighted_Opportunity','Compliance']])
+elif page=='Investment Simulator':
+    from investment_simulator import render
+    render(c, D, chart, metrics)
 else:
     st.write(D['risk_objective'])
     st.subheader('Risk indicators and weights');w=pd.DataFrame(D['risk_weights']);w['weight']=w.weight*100;table(w.rename(columns={'var':'Risk Indicator','category':'Risk Category','weight':'Weight (%)','direction':'Risk Direction','source':'Data Source','unit':'Unit of Measurement'}))
